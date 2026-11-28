@@ -1,17 +1,5 @@
 [
   {
-    "id": "e15daf70ed3e3b66",
-    "title": "HTML-in-Canvasでページトランジションするライブラリを作った - マルシテイア",
-    "url": "https://blog.amagi.dev/entry/vfx-js-transitions",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-10T22:53:09.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fblog.amagi.dev%2Fentry%2Fvfx-js-transitions",
-    "category": "RELEASE",
-    "summary": "# 開発者向け：HTML-in-Canvas によるページ遷移アニメーション\n\n## 課題と技術\nWebGL を活用した HTML-in-Canvas のライブラリである「VFX-JS transitions v0.1.0」が公開されました。この技術は、既存の JavaScript パッケージを追加することで、ページ遷移時の WebGL トランジションを実現できます。Chrome 157 で実装された機能であり、フレームワークにバインディングも用意されています。\n\n## 結論\n開発者は、Web UI の未来表現として、簡易的なコードでページ遷移アニメーションを実装できるという推奨しています。これにより、既存のアプリやフレームワークを拡張し、新しい視覚的な体験を提供できます。\n\n## 方法\n開発者は、React や Astro や SvelteKit のフレームワークにバインディングを適用します。具体的には、`Layout` を作成し、ページ内でのトランジションを呼び出すことで実装可能です。また、AI ツールを活用したデモも提供されています。\n\n本文では、具体的なコード例や使用ケースが記載されていますが、詳細な技術用語は短く説明しています。",
-    "imageUrls": []
-  },
-  {
     "id": "c565834c8a7b4188",
     "title": "復元の検証表は9種類あったのに、通常の操作では作れないデータを通していた話",
     "url": "https://zenn.dev/itaraiguma/articles/backup-restore-implicit-invariants",
@@ -13055,6 +13043,15 @@
     "publishedAt": "2023-10-09T23:51:29.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20080714082210%2Fhttps%3A%2F%2Fjapan.cnet.com%2Fblog%2Fkenn%2F2008%2F07%2F13%2Fentry_27012223%2F"
+  },
+  {
+    "id": "37da11c89b57e0f8",
+    "title": "Home | D2 Documentation",
+    "url": "https://d2lang.com/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2023-05-08T07:37:32.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fd2lang.com%2F"
   },
   {
     "id": "f1ce050338fdf049",

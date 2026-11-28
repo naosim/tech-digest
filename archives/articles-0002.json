@@ -1,17 +1,5 @@
 [
   {
-    "id": "0bac8ddf3f6c6734",
-    "title": "自分のPCで動く日本語AIアシスタント『ヤタ』を作った",
-    "url": "https://zenn.dev/koheip/articles/yata-local-ai-assistant",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-11-21T15:45:57.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Tyw9Epco--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AEPC%25E3%2581%25A7%25E5%258B%2595%25E3%2581%258F%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259EAI%25E3%2582%25A2%25E3%2582%25B7%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2588%25E3%2580%258E%25E3%2583%25A4%25E3%2582%25BF%25E3%2580%258F%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:koheip%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSnVtMDBHamZWdDMxRS12bVNuOW9GTlpsWnhURTFWNnJQZDJ6dzgxSzJlNE5LUmZ2Uk49czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "category": "GENERAL",
-    "summary": "# ZEN 大学開発の「ヤタ」プロジェクト\n\n**テーマ**: AI エージェント開発における個人化とセキュリティのバランス\n**結論**: 個人PC上で動作する自律型アシスタントとして、安全確認と記憶保存を重視した設計が採用された。\n**方法**: Python3.11以上のバックエンドとReactベースのUIを基に、Grok Bot からClaudeモデルを用いたループシステムで、ツール呼び出しと記憶管理を統合した。\n\n本文では、開発者は「自分のPCで動作し、必要な時だけ手を動ける」アシスタントを個人開発した。チャット機能に加え、検索やメール送信、スケジュール管理など、日本のサービスとの連携を構築する設計を重視した。特に、外部サービスの操作は必ずユーザーの許可を得る仕組みを採用しており、セキュリティとプライバシーを考慮したアーキテクチャが採用された。\n\n開発の過程では、Grok Bot の概念に基づき、モデルをClaudeに仕上げた。ツール定義やリスク管理の仕組みも、後述のループシステムで実装された。最終的に、ローカルAIモデルの活用や、完全オフラインモードの機能など、開発者にとって重要な技術的ポイントが整理された。",
-    "imageUrls": []
-  },
-  {
     "id": "f109b1c72dd434c2",
     "title": "クイズの順位を公平にする：正解数＋タイムのタイブレークと計測区間",
     "url": "https://zenn.dev/quizmytree/articles/2f2f5cbdff86dd",
@@ -14237,5 +14225,17 @@
     "publishedAt": "2026-11-10T23:02:09.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwirelesswire.jp%2F2026%2F11%2F94886%2F"
+  },
+  {
+    "id": "e15daf70ed3e3b66",
+    "title": "HTML-in-Canvasでページトランジションするライブラリを作った - マルシテイア",
+    "url": "https://blog.amagi.dev/entry/vfx-js-transitions",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T22:53:09.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fblog.amagi.dev%2Fentry%2Fvfx-js-transitions",
+    "category": "RELEASE",
+    "summary": "# 開発者向け：HTML-in-Canvas によるページ遷移アニメーション\n\n## 課題と技術\nWebGL を活用した HTML-in-Canvas のライブラリである「VFX-JS transitions v0.1.0」が公開されました。この技術は、既存の JavaScript パッケージを追加することで、ページ遷移時の WebGL トランジションを実現できます。Chrome 157 で実装された機能であり、フレームワークにバインディングも用意されています。\n\n## 結論\n開発者は、Web UI の未来表現として、簡易的なコードでページ遷移アニメーションを実装できるという推奨しています。これにより、既存のアプリやフレームワークを拡張し、新しい視覚的な体験を提供できます。\n\n## 方法\n開発者は、React や Astro や SvelteKit のフレームワークにバインディングを適用します。具体的には、`Layout` を作成し、ページ内でのトランジションを呼び出すことで実装可能です。また、AI ツールを活用したデモも提供されています。\n\n本文では、具体的なコード例や使用ケースが記載されていますが、詳細な技術用語は短く説明しています。",
+    "imageUrls": []
   }
 ]
