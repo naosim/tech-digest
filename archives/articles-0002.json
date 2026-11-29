@@ -1,25 +1,5 @@
 [
   {
-    "id": "f109b1c72dd434c2",
-    "title": "クイズの順位を公平にする：正解数＋タイムのタイブレークと計測区間",
-    "url": "https://zenn.dev/quizmytree/articles/2f2f5cbdff86dd",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-11-21T15:01:26.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--W8_po43D--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25AF%25E3%2582%25A4%25E3%2582%25BA%25E3%2581%25AE%25E9%25A0%2586%25E4%25BD%258D%25E3%2582%2592%25E5%2585%25AC%25E5%25B9%25B3%25E3%2581%25AB%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E6%25AD%25A3%25E8%25A7%25A3%25E6%2595%25B0%25EF%25BC%258B%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2581%25AE%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25AF%25E3%2581%25A8%25E8%25A8%2588%25E6%25B8%25AC%25E5%258C%25BA%25E9%2596%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Quiz%2520My%2520Tree%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvcS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "category": "RELEASE",
-    "summary": "# 課題と解決方法：友だち理解度クイズの順位計算設計\n\nこの記事では、友だち理解度クイズのランキングシステムを設計した重要なポイントを解説します。従来の「同点なら速い方上位」のタイブレークは実務で壊れやすいため、サーバー側の時間計測ルールと比較キーの明確化が提案されています。\n\n主要な課題は、手紙作成や記録時間の影響による順位歪みです。サーバー側で正確な時刻を記録し、開始・終了の定義を統一することで、公平性を確保します。また、1 問 1 回という制約下では、サーバー側の時間計算と一意制約の組み合わせにより、再読み込みによる破綻を防ぐ設計が採用されています。\n\n最終的な設計は、正解数を基準とし、回答中の所要時間を第 2 キーとして設定します。同点処理や手紙作成は計測外に留め、サーバー側の権威を持つことで順位計算の安定性を保ちます。この仕組みは季節イベントだけでなく、社内クイズや学習アプリにも適用可能です。仕様の実例を参照することで、より正確な運用が可能です。",
-    "imageUrls": []
-  },
-  {
-    "id": "d22b1820a2c930cd",
-    "title": "【備忘録】Copilotハーネスでcomputer useをざっくり解説 ― 12月のプレビュー前に全体像を整理",
-    "url": "https://qiita.com/Tadataka_Takahashi/items/42d15e487df873a51283?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-11-21T14:51:39.000Z",
-    "status": "pending"
-  },
-  {
     "id": "d4dc954e32ddc07e",
     "title": "D言語の更新まとめ 2026年8月版（dmd 2.113.0）",
     "url": "https://qiita.com/lempiji/items/ad328661ffa305976f40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -13116,6 +13096,15 @@
     ]
   },
   {
+    "id": "5a8b2faf9b8ba8cd",
+    "title": "2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life",
+    "url": "https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-11T12:30:45.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Fmasasuzu%2F2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life"
+  },
+  {
     "id": "4f67075c4af50f7d",
     "title": "ローカルLLMはゲーム開発に使えるか、スクウェア・エニックスがNemotronで検証",
     "url": "https://pc.watch.impress.co.jp/docs/news/2155676.html",
@@ -14237,5 +14226,14 @@
     "category": "RELEASE",
     "summary": "# 開発者向け：HTML-in-Canvas によるページ遷移アニメーション\n\n## 課題と技術\nWebGL を活用した HTML-in-Canvas のライブラリである「VFX-JS transitions v0.1.0」が公開されました。この技術は、既存の JavaScript パッケージを追加することで、ページ遷移時の WebGL トランジションを実現できます。Chrome 157 で実装された機能であり、フレームワークにバインディングも用意されています。\n\n## 結論\n開発者は、Web UI の未来表現として、簡易的なコードでページ遷移アニメーションを実装できるという推奨しています。これにより、既存のアプリやフレームワークを拡張し、新しい視覚的な体験を提供できます。\n\n## 方法\n開発者は、React や Astro や SvelteKit のフレームワークにバインディングを適用します。具体的には、`Layout` を作成し、ページ内でのトランジションを呼び出すことで実装可能です。また、AI ツールを活用したデモも提供されています。\n\n本文では、具体的なコード例や使用ケースが記載されていますが、詳細な技術用語は短く説明しています。",
     "imageUrls": []
+  },
+  {
+    "id": "c565834c8a7b4188",
+    "title": "復元の検証表は9種類あったのに、通常の操作では作れないデータを通していた話",
+    "url": "https://zenn.dev/itaraiguma/articles/backup-restore-implicit-invariants",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-10T22:27:55.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--XoIriKTp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25BE%25A9%25E5%2585%2583%25E3%2581%25AE%25E6%25A4%259C%25E8%25A8%25BC%25E8%25A1%25A8%25E3%2581%25AF9%25E7%25A8%25AE%25E9%25A1%259E%25E3%2581%2582%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581%25E9%2580%259A%25E5%25B8%25B8%25E3%2581%25AE%25E6%2593%258D%25E4%25BD%259C%25E3%2581%25A7%25E3%2581%25AF%25E4%25BD%259C%25E3%2582%258C%25E3%2581%25AA%25E3%2581%2584%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%2592%25E9%2580%259A%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:IT%25E3%2582%25A2%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25B0%25E3%2583%259E%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFlZmMxMmY2MTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]
