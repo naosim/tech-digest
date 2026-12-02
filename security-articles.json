@@ -1,5 +1,159 @@
 [
   {
+    "id": "401fa8746e4468ca",
+    "title": "OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）",
+    "url": "https://jvn.jp/vu/JVNVU93781704/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-02T00:30:30.000Z"
+  },
+  {
+    "id": "a15966da1d169328",
+    "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）",
+    "url": "https://jvn.jp/vu/JVNVU96910018/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-02T00:30:15.000Z"
+  },
+  {
+    "id": "5dcee8c129cdb033",
+    "title": "Siemens製品に対するアップデート（2026年12月）",
+    "url": "https://jvn.jp/vu/JVNVU94213869/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-02T00:30:00.000Z"
+  },
+  {
+    "id": "e58f023d292ae88a",
+    "title": "Weekly Report: GeoServerに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "61fa21d9993ba302",
+    "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "7cb3dec9f06c0b28",
+    "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "4663421cb4cddbf9",
+    "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "8e82b8367218dcdb",
+    "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#5",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "e60c182aaf781559",
+    "title": "Weekly Report: OpenSSLに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#6",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "ea05c85ab7909bce",
+    "title": "Weekly Report: 複数のVMware製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#7",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "5ce3ca6031d0a877",
+    "title": "Weekly Report: 複数のASUS製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#8",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "15d0f84c05e22131",
+    "title": "Weekly Report: 複数のAdobe製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#9",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "bfe5466bd15bd3d1",
+    "title": "Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#10",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "7a33f48a906d795f",
+    "title": "Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#11",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "2f76ea71502256f7",
+    "title": "Weekly Report: 複数のElastic製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#12",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "92023e9ec1e3c547",
+    "title": "Weekly Report: Google Chromeに不適切な入力検証の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#13",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "52c845e41f8820cd",
+    "title": "Weekly Report: 複数のHPE製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#14",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "cbc3175cf6784054",
+    "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-02T00:07:00.000Z"
+  },
+  {
+    "id": "f0f736b55f7576ca",
+    "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
+    "url": "https://jvn.jp/jp/JVN73624238/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-01T07:30:00.000Z"
+  },
+  {
+    "id": "8edae24175955410",
+    "title": "Apache Struts 2における複数の脆弱性（2026年11月）",
+    "url": "https://jvn.jp/vu/JVNVU91472227/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-01T05:15:00.000Z"
+  },
+  {
+    "id": "5d201a890fa335c4",
+    "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-01T04:20:00.000Z"
+  },
+  {
+    "id": "7d62418b6940b5a3",
+    "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+    "source": "IPA 重要なセキュリティ情報",
+    "publishedAt": "2026-11-30T15:00:00.000Z"
+  },
+  {
     "id": "e4fea27e586ccdbc",
     "title": "EspoCRMにおけるクロスサイトスクリプティングの脆弱性",
     "url": "https://jvn.jp/jp/JVN36592422/",
