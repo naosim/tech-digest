@@ -1,5 +1,33 @@
 [
   {
+    "id": "19cba4f765a34fef",
+    "title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
+    "url": "https://jvn.jp/jp/JVN12986769/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-03T05:00:00.000Z"
+  },
+  {
+    "id": "3c51378691aa4325",
+    "title": "GROWIにおける権限チェックの欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN78644665/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-02T03:00:30.000Z"
+  },
+  {
+    "id": "26f26d2e40b41420",
+    "title": "WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性",
+    "url": "https://jvn.jp/jp/JVN02532046/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-02T03:00:15.000Z"
+  },
+  {
+    "id": "eeb6d6138eb581e4",
+    "title": "EasyCTF 機能改善版における権限チェックの欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN88590921/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-02T03:00:00.000Z"
+  },
+  {
     "id": "401fa8746e4468ca",
     "title": "OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）",
     "url": "https://jvn.jp/vu/JVNVU93781704/",
