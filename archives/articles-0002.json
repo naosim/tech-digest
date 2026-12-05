@@ -1,17 +1,5 @@
 [
   {
-    "id": "659c7ba28c2dea0d",
-    "title": "\"リーマン予想の証明\"の検証は現在どこまで進んでいるか｜加藤文元",
-    "url": "https://note.com/katobungen/n/n9c2bb939b9c7",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T13:55:02.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnote.com%2Fkatobungen%2Fn%2Fn9c2bb939b9c7",
-    "category": "RELEASE",
-    "summary": "# 論文発表：リーマン予想証明の正式確認\n\n**テーマ**: 論文発表：リーマン予想証明の正式確認\n結論：この研究は、Levent Alpöge氏のコードによるリーマン予想の証明を正式に確認し、その信頼性を評価した結果を示している。\n方法：Sutherland氏の検証記録に基づき、175,187 モジュールのコードをコンパイルし、複数の独立カーネル（nanoda、con-leche、lean4lean）を用いて検証を遂げた。\n\n本文には情報がない項目は「本文に記載なし」とします。要約では、11 月 20 日 16:43 UTC で Lean 4.33.1 と Mathlib を使用し、すべてのモジュールのコンパイルが完了しました。その後、18 時間 17 分後、leanchecker が全モジュールのカーネル再検査を完了し、拒否されたモジュールは 0 件でした。さらに、Rust 製カーネルと独立実装の con-leche が証明データ全体を受理し、最終的に 21 日 6 時 19 分頃、lean4lean の再検査も成功しました。検証結果では、誤った証明やバグによる問題点については、すでに非常に低い確率で解決されたことが示されています。また、数学的な証明項の一致性に関するチェックも成功し、リーマン予想の正しい証明として認められています。",
-    "imageUrls": []
-  },
-  {
     "id": "5c9060cdd35a56ec",
     "title": "54分かかったCIをブラウザテストの4分割で23分にした。2週間後は26分前後に戻った",
     "url": "https://zenn.dev/nishi0001/articles/ci-browser-test-split-54-to-23",
@@ -14284,5 +14272,14 @@
     "publishedAt": "2026-11-10T21:34:21.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35254669%2F"
+  },
+  {
+    "id": "4172e0a227e6491a",
+    "title": "Workers で静的ページを大量生成するSEO設計と、検索数で直した3か所",
+    "url": "https://zenn.dev/sakidori/articles/20261027-workers-static-pages-seo",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-10T21:14:47.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--q1WKNn3n--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Workers%2520%25E3%2581%25A7%25E9%259D%2599%25E7%259A%2584%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%2592%25E5%25A4%25A7%25E9%2587%258F%25E7%2594%259F%25E6%2588%2590%25E3%2581%2599%25E3%2582%258BSEO%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25A8%25E3%2580%2581%25E6%25A4%259C%25E7%25B4%25A2%25E6%2595%25B0%25E3%2581%25A7%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F3%25E3%2581%258B%25E6%2589%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:sakidori%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwNTgxN2IyYTYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]
