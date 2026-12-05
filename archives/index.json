@@ -14,9 +14,15 @@
     },
     {
       "file": "articles-0003.json",
-      "count": 996,
+      "count": 1000,
       "oldestPublishedAt": "2026-11-21T13:55:02.000Z",
-      "newestPublishedAt": "2026-12-03T22:11:53.000Z"
+      "newestPublishedAt": "2026-12-03T22:13:00.000Z"
+    },
+    {
+      "file": "articles-0004.json",
+      "count": 60,
+      "oldestPublishedAt": "2026-12-03T22:14:49.000Z",
+      "newestPublishedAt": "2026-12-04T09:31:15.000Z"
     }
   ]
 }
