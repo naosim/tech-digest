@@ -1,22 +1,5 @@
 [
   {
-    "id": "1b11d26422310e42",
-    "title": "GitHub - luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-    "url": "https://github.com/luka0x12/Lyra",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-03T22:11:53.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.com%2Fluka0x12%2FLyra"
-  },
-  {
-    "id": "68ebaee84761fe98",
-    "title": "技術書典21初出展レポート：コミケ勢が感じた違い、準備のコツ、受け取った熱量",
-    "url": "https://qiita.com/kitagawa_sapeet/items/3207d41202fabbd6e8e5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-03T22:11:25.000Z",
-    "status": "pending"
-  },
-  {
     "id": "0966f59a9e8845ee",
     "title": "運用10年目のゲームQAで、AIに「ゼロから考えさせない」テストケース作成を試した話",
     "url": "https://qiita.com/mountainQ/items/2735412b6d45f6bee2c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -10650,5 +10633,31 @@
     "category": "RELEASE",
     "summary": "# 論文発表：リーマン予想証明の正式確認\n\n**テーマ**: 論文発表：リーマン予想証明の正式確認\n結論：この研究は、Levent Alpöge氏のコードによるリーマン予想の証明を正式に確認し、その信頼性を評価した結果を示している。\n方法：Sutherland氏の検証記録に基づき、175,187 モジュールのコードをコンパイルし、複数の独立カーネル（nanoda、con-leche、lean4lean）を用いて検証を遂げた。\n\n本文には情報がない項目は「本文に記載なし」とします。要約では、11 月 20 日 16:43 UTC で Lean 4.33.1 と Mathlib を使用し、すべてのモジュールのコンパイルが完了しました。その後、18 時間 17 分後、leanchecker が全モジュールのカーネル再検査を完了し、拒否されたモジュールは 0 件でした。さらに、Rust 製カーネルと独立実装の con-leche が証明データ全体を受理し、最終的に 21 日 6 時 19 分頃、lean4lean の再検査も成功しました。検証結果では、誤った証明やバグによる問題点については、すでに非常に低い確率で解決されたことが示されています。また、数学的な証明項の一致性に関するチェックも成功し、リーマン予想の正しい証明として認められています。",
     "imageUrls": []
+  },
+  {
+    "id": "5c9060cdd35a56ec",
+    "title": "54分かかったCIをブラウザテストの4分割で23分にした。2週間後は26分前後に戻った",
+    "url": "https://zenn.dev/nishi0001/articles/ci-browser-test-split-54-to-23",
+    "source": "Zenn (playwright)",
+    "publishedAt": "2026-11-21T13:24:49.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--LhElIqZe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:54%25E5%2588%2586%25E3%2581%258B%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259FCI%25E3%2582%2592%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AE4%25E5%2588%2586%25E5%2589%25B2%25E3%2581%25A723%25E5%2588%2586%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E3%2580%25822%25E9%2580%25B1%25E9%2596%2593%25E5%25BE%258C%25E3%2581%25AF26%25E5%2588%2586%25E5%2589%258D%25E5%25BE%258C%25E3%2581%25AB%25E6%2588%25BB%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%25A5%25BF%25E5%258E%259F%25E4%25B8%2580%25E8%25BC%259D%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlFEVlNTc0dVbDBHZFhJaUFBTUdmVEx6VEhUUHBYcm92OVRzT3VQV3VIR3FUbF9WX3o9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "category": "RELEASE",
+    "summary": "# 開発者向け：Web アプリの CI チェックフローの改善提案\n\n**テーマ**: Web アプリの CI チェックフローとブラウザテストの効率化について\n\n**結論**: 分割したワークフローを採用することで、テスト時間の増加は減少し、失敗時の記録も減らしました。ただし、必須チェックの管理には注意が必要です。\n\n**方法**: PR の各段階を別々のジョブに分割し、結果を統合する構成を採用しました。Playwright の設定により、1 本が失敗しても残りの作業は続けます。最終的に「チェック成功」かつ「ブラウザテスト成功」の両方が必要となる条件を設定し、失敗時のスクリーンショットとトレースを記録します。\n\n本文では、分割前のワークフローのコメントに記録が残っていた部分や、実際のデータに基づき、新しいジョブ構成を提案しています。ただし、公式の記述から起こりうべき対策として推奨されています。",
+    "imageUrls": []
+  },
+  {
+    "id": "a8a624c8c09795aa",
+    "title": "新宿駅で財布を忘れて家に帰れない女の子から「PayPay1000円分を現金で交換して貰えませんか？」とお願いされ、「返さなくていいよ」と1000円あげたら喜ばれず戸惑っていた",
+    "url": "https://togetter.com/li/2773268",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T12:31:59.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftogetter.com%2Fli%2F2773268",
+    "category": "TROUBLESHOOT",
+    "summary": "# 課題と解決方法：PayPay 詐欺の対策\n\n**結論**\nPayPay の残高を現金で交換する依頼から誘発された詐欺被害を防ぐことが重要です。個人情報を流出させないよう注意が必要です。\n\n**方法**\nスマホを乗っ取る偽アプリや、電話での連絡を行い、PayPay の情報を抜き取る行為を避ける必要があります。具体的な対策として、スマホのセキュリティ設定や、知らぬ人の連絡先を確認し、不正な請求を拒否することが推奨されます。\n\n**本文記載なし**\n本文には、具体的な詐欺手法の詳細や再発防止の具体的な手順は記載されていません。そのため、一般的な対策として「スマホのセキュリティ設定」や「知らぬ人の確認」などを推測しています。",
+    "imageUrls": [
+      "https://s.tgstc.com/static/web/p.gif"
+    ]
   }
 ]

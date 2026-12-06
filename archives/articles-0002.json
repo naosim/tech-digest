@@ -1,31 +1,5 @@
 [
   {
-    "id": "5c9060cdd35a56ec",
-    "title": "54分かかったCIをブラウザテストの4分割で23分にした。2週間後は26分前後に戻った",
-    "url": "https://zenn.dev/nishi0001/articles/ci-browser-test-split-54-to-23",
-    "source": "Zenn (playwright)",
-    "publishedAt": "2026-11-21T13:24:49.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--LhElIqZe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:54%25E5%2588%2586%25E3%2581%258B%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259FCI%25E3%2582%2592%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AE4%25E5%2588%2586%25E5%2589%25B2%25E3%2581%25A723%25E5%2588%2586%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E3%2580%25822%25E9%2580%25B1%25E9%2596%2593%25E5%25BE%258C%25E3%2581%25AF26%25E5%2588%2586%25E5%2589%258D%25E5%25BE%258C%25E3%2581%25AB%25E6%2588%25BB%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%25A5%25BF%25E5%258E%259F%25E4%25B8%2580%25E8%25BC%259D%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlFEVlNTc0dVbDBHZFhJaUFBTUdmVEx6VEhUUHBYcm92OVRzT3VQV3VIR3FUbF9WX3o9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "category": "RELEASE",
-    "summary": "# 開発者向け：Web アプリの CI チェックフローの改善提案\n\n**テーマ**: Web アプリの CI チェックフローとブラウザテストの効率化について\n\n**結論**: 分割したワークフローを採用することで、テスト時間の増加は減少し、失敗時の記録も減らしました。ただし、必須チェックの管理には注意が必要です。\n\n**方法**: PR の各段階を別々のジョブに分割し、結果を統合する構成を採用しました。Playwright の設定により、1 本が失敗しても残りの作業は続けます。最終的に「チェック成功」かつ「ブラウザテスト成功」の両方が必要となる条件を設定し、失敗時のスクリーンショットとトレースを記録します。\n\n本文では、分割前のワークフローのコメントに記録が残っていた部分や、実際のデータに基づき、新しいジョブ構成を提案しています。ただし、公式の記述から起こりうべき対策として推奨されています。",
-    "imageUrls": []
-  },
-  {
-    "id": "a8a624c8c09795aa",
-    "title": "新宿駅で財布を忘れて家に帰れない女の子から「PayPay1000円分を現金で交換して貰えませんか？」とお願いされ、「返さなくていいよ」と1000円あげたら喜ばれず戸惑っていた",
-    "url": "https://togetter.com/li/2773268",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T12:31:59.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftogetter.com%2Fli%2F2773268",
-    "category": "TROUBLESHOOT",
-    "summary": "# 課題と解決方法：PayPay 詐欺の対策\n\n**結論**\nPayPay の残高を現金で交換する依頼から誘発された詐欺被害を防ぐことが重要です。個人情報を流出させないよう注意が必要です。\n\n**方法**\nスマホを乗っ取る偽アプリや、電話での連絡を行い、PayPay の情報を抜き取る行為を避ける必要があります。具体的な対策として、スマホのセキュリティ設定や、知らぬ人の連絡先を確認し、不正な請求を拒否することが推奨されます。\n\n**本文記載なし**\n本文には、具体的な詐欺手法の詳細や再発防止の具体的な手順は記載されていません。そのため、一般的な対策として「スマホのセキュリティ設定」や「知らぬ人の確認」などを推測しています。",
-    "imageUrls": [
-      "https://s.tgstc.com/static/web/p.gif"
-    ]
-  },
-  {
     "id": "b88976c32d55f91f",
     "title": "[AI-Driven Modernization] 既存コードからAIエージェント向けの仕様書を起こす「Reverse Spec Flow」を公開しました | Amazon Web Services",
     "url": "https://aws.amazon.com/jp/blogs/news/aidm-introducing-reverse-spec-flow/",
@@ -6501,6 +6475,15 @@
     "publishedAt": "2026-11-17T05:06:32.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261117-openai-child-safety%2F"
+  },
+  {
+    "id": "4272c6068b203170",
+    "title": "あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita",
+    "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-17T04:38:48.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2FBaspisKawaE%2Fitems%2F933b883e4585ebd59299"
   },
   {
     "id": "37b90e8cc7dd79fb",
@@ -14281,5 +14264,14 @@
     "publishedAt": "2026-11-10T21:14:47.000Z",
     "status": "completed",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--q1WKNn3n--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Workers%2520%25E3%2581%25A7%25E9%259D%2599%25E7%259A%2584%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%2592%25E5%25A4%25A7%25E9%2587%258F%25E7%2594%259F%25E6%2588%2590%25E3%2581%2599%25E3%2582%258BSEO%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25A8%25E3%2580%2581%25E6%25A4%259C%25E7%25B4%25A2%25E6%2595%25B0%25E3%2581%25A7%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F3%25E3%2581%258B%25E6%2589%2580%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:sakidori%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkwNTgxN2IyYTYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "1408780a1e641bc3",
+    "title": "「盗撮」→「法律で規制」が話題のAI眼鏡　海外では大ヒットなのに、日本での普及は限定的　ビジネスでの活用事例を探る",
+    "url": "https://www.itmedia.co.jp/news/article/2611/11/2000002913/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T20:34:16.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2611%2F11%2F2000002913%2F"
   }
 ]
