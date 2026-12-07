@@ -1,5 +1,19 @@
 [
   {
+    "id": "94ae320af5dd95ef",
+    "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
+    "url": "https://jvn.jp/jp/JVN63837644/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-07T05:00:00.000Z"
+  },
+  {
+    "id": "ca0126af845f2568",
+    "title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU97751833/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-07T04:00:00.000Z"
+  },
+  {
     "id": "a679057d485c0958",
     "title": "TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
     "url": "https://jvn.jp/vu/JVNVU93684101/",
