@@ -1,21 +1,5 @@
 [
   {
-    "id": "b88976c32d55f91f",
-    "title": "[AI-Driven Modernization] 既存コードからAIエージェント向けの仕様書を起こす「Reverse Spec Flow」を公開しました | Amazon Web Services",
-    "url": "https://aws.amazon.com/jp/blogs/news/aidm-introducing-reverse-spec-flow/",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T12:08:39.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Faws.amazon.com%2Fjp%2Fblogs%2Fnews%2Faidm-introducing-reverse-spec-flow%2F",
-    "category": "RELEASE",
-    "summary": "開発者向けに直訳調を避けた自然な日本語で要約します。\n\n**テーマ：AI-Driven Modernization のアプローチと技術スタックの更新**\n\nAWS Japan は、AI エージェントによる移行作業を支援する「AI Modernization Flow（AIMF）」と、仕様書がない古くないアプリへの対応を支援する「Reverse Spec Flow（RSF）」の両方を公開しました。今回は、既存のフレームワークや技術の都合が仕様書に反映されず、コードから読み取れない部分の漏れを解決する RSF を紹介します。\n\n**結論：仕様書に基づいた再構築と確認プロセスの重要性**\nAI エージェントによる仕様書作成は、誤りやハルシネーションを避けるため、厳密な検証プロセスが必要です。実装事実の層と業務本質の層を明確に区分し、コードとの矛盾を記録することで信頼性を確保します。\n\n**方法：5 段階の検証フローと動的確認**\nRSF は、ソースコードを一度に読み込むのではなく、各段階で解析対象のコミットやアーキテクチャを固定し、根拠付きの仕様書を作成します。最終的にゲートチェックスクリプト（gates.sh）による点検により、誤りや欠落を除外します。また、仕様書にはファイルのIDを付け、必要な部分だけを参照する機能も追加しました。\n\n本文では、AI エージェントが自動確認を行うのではなく、人間の検証が必要な場面は明確に定義されています。このプロセスは、業務ロジックの変換や技術スタックの更新を支援し、信頼性の高い移行作業を実現します。",
-    "imageUrls": [
-      "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/20/fig1_approach_new-1.png",
-      "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/20/fig2_phases.png",
-      "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/20/fig3_deliverable.png"
-    ]
-  },
-  {
     "id": "51ca2e12e49f4865",
     "title": "情報漏えいを公表しないリスクの要点整理",
     "url": "https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -14273,5 +14257,14 @@
     "publishedAt": "2026-11-10T20:34:16.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2611%2F11%2F2000002913%2F"
+  },
+  {
+    "id": "cbd3c210bac5bb96",
+    "title": "スキマバイト「シェアフル」に不正アクセス　最大750万アカウント漏えいか　給与振込用の口座情報なども",
+    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003072/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T18:29:45.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2611%2F10%2F2000003072%2F"
   }
 ]
