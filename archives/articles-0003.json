@@ -1,13 +1,5 @@
 [
   {
-    "id": "4d405b938dd8767b",
-    "title": "【Kaggle × Claude Code】Agentを開発チームとして回す：人間が課題に集中するための体制づくり",
-    "url": "https://qiita.com/yuitomo/items/8d19970914996b62ea80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-03T22:07:53.000Z",
-    "status": "pending"
-  },
-  {
     "id": "92a29c967569b071",
     "title": "WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表",
     "url": "https://gigazine.net/news/20261204-post-quantum-wireguard-v2/",
@@ -10668,5 +10660,16 @@
       "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/20/fig2_phases.png",
       "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/20/fig3_deliverable.png"
     ]
+  },
+  {
+    "id": "51ca2e12e49f4865",
+    "title": "情報漏えいを公表しないリスクの要点整理",
+    "url": "https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-11-21T11:51:38.000Z",
+    "status": "completed",
+    "category": "GENERAL",
+    "summary": "業務におけるセキュリティ動向の透明化において、情報漏えいの公表は現在「義務化された報告」としての義務と、「世間公開」の自由な範囲で混同されやすい状況です。個人情報保護委員会の報告件数は増加しており、政府が緊急対策を講じつつも、報道発表まで義務化されていない現状が課題となっています。\n\n特に、二重恐喝やリークサイトという新たな攻撃手法が標準化された結果、従来の「秘密」を公開する前提が崩れ、攻撃者がデータを公開することでリスクを最大化する傾向にあります。これにより、漏えいそのものよりも隠蔽の形で報道されるケースが増加し、責任の所在が明確になりにくくなっています。開発者は、この状況下では報告義務と公開基準を事前に文書化し、調査完了後の公表フローを明確化することが推奨されます。\n\n結論として、現状の制度上の混同は継続するものの、攻撃者の常態化により前提が崩れ、より明確な判断基準が必要となります。今後の対策には、CSIRT だけでなく広報や法務層の合意を含めた公開基準の具体化を行うことが重要です。",
+    "imageUrls": []
   }
 ]

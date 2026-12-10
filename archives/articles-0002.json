@@ -1,16 +1,5 @@
 [
   {
-    "id": "51ca2e12e49f4865",
-    "title": "情報漏えいを公表しないリスクの要点整理",
-    "url": "https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-11-21T11:51:38.000Z",
-    "status": "completed",
-    "category": "GENERAL",
-    "summary": "業務におけるセキュリティ動向の透明化において、情報漏えいの公表は現在「義務化された報告」としての義務と、「世間公開」の自由な範囲で混同されやすい状況です。個人情報保護委員会の報告件数は増加しており、政府が緊急対策を講じつつも、報道発表まで義務化されていない現状が課題となっています。\n\n特に、二重恐喝やリークサイトという新たな攻撃手法が標準化された結果、従来の「秘密」を公開する前提が崩れ、攻撃者がデータを公開することでリスクを最大化する傾向にあります。これにより、漏えいそのものよりも隠蔽の形で報道されるケースが増加し、責任の所在が明確になりにくくなっています。開発者は、この状況下では報告義務と公開基準を事前に文書化し、調査完了後の公表フローを明確化することが推奨されます。\n\n結論として、現状の制度上の混同は継続するものの、攻撃者の常態化により前提が崩れ、より明確な判断基準が必要となります。今後の対策には、CSIRT だけでなく広報や法務層の合意を含めた公開基準の具体化を行うことが重要です。",
-    "imageUrls": []
-  },
-  {
     "id": "f241aa5c5461fdb4",
     "title": "グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に",
     "url": "https://k-tai.watch.impress.co.jp/docs/news/2157164.html",
@@ -14266,5 +14255,14 @@
     "publishedAt": "2026-11-10T18:29:45.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2611%2F10%2F2000003072%2F"
+  },
+  {
+    "id": "1a1ca0b58f1e17b4",
+    "title": "2026年度 新卒研修『AWS インフラハンズオン』の資料を公開します | CyberAgent Developers Blog",
+    "url": "https://developers.cyberagent.co.jp/blog/archives/66422/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T17:38:49.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fdevelopers.cyberagent.co.jp%2Fblog%2Farchives%2F66422%2F"
   }
 ]
