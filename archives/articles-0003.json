@@ -1,14 +1,5 @@
 [
   {
-    "id": "92a29c967569b071",
-    "title": "WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表",
-    "url": "https://gigazine.net/news/20261204-post-quantum-wireguard-v2/",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-03T22:07:47.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261204-post-quantum-wireguard-v2%2F"
-  },
-  {
     "id": "cf1ee6741e9aaeb6",
     "title": "WordPressのMCPサーバー機能を使ってみた",
     "url": "https://qiita.com/ha_naopapa/items/a63d84b28e814f20724a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -10671,5 +10662,25 @@
     "category": "GENERAL",
     "summary": "業務におけるセキュリティ動向の透明化において、情報漏えいの公表は現在「義務化された報告」としての義務と、「世間公開」の自由な範囲で混同されやすい状況です。個人情報保護委員会の報告件数は増加しており、政府が緊急対策を講じつつも、報道発表まで義務化されていない現状が課題となっています。\n\n特に、二重恐喝やリークサイトという新たな攻撃手法が標準化された結果、従来の「秘密」を公開する前提が崩れ、攻撃者がデータを公開することでリスクを最大化する傾向にあります。これにより、漏えいそのものよりも隠蔽の形で報道されるケースが増加し、責任の所在が明確になりにくくなっています。開発者は、この状況下では報告義務と公開基準を事前に文書化し、調査完了後の公表フローを明確化することが推奨されます。\n\n結論として、現状の制度上の混同は継続するものの、攻撃者の常態化により前提が崩れ、より明確な判断基準が必要となります。今後の対策には、CSIRT だけでなく広報や法務層の合意を含めた公開基準の具体化を行うことが重要です。",
     "imageUrls": []
+  },
+  {
+    "id": "f241aa5c5461fdb4",
+    "title": "グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2157164.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T11:39:45.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fdocs%2Fnews%2F2157164.html",
+    "category": "RELEASE",
+    "summary": "米グーグルは Web 版の Gemini Notebook を拡張する機能を追加し、18 歳以上のユーザーを対象に展開しています。チャット欄に「make me a site」を入力することで、作業や学習のための内容の説明を受け取り、自動でサイトを作成する機能を実装しました。利用例として、視覚的な資料作成やプロジェクト管理ツールなど、具体的な活用ケースが示されています。また、化学資料の分析や四半期の売上実績の確認など、多様な用途に対応する操作可能な画面も提供されています。生成されたサイトは新しいタブで開くことで、他のユーザーにも共有可能になります。モバイルアプリ版のリリースも近い時期に予定されています。",
+    "imageUrls": [
+      "https://asset.watch.impress.co.jp/img/ktw/docs/2157/164/09_l.jpg",
+      "https://asset.watch.impress.co.jp/img/ktw/docs/2157/164/01_m.jpg",
+      "https://asset.watch.impress.co.jp/img/ktw/docs/2157/164/02_m.jpg",
+      "https://asset.watch.impress.co.jp/img/ktw/docs/2157/164/03_m.jpg",
+      "https://asset.watch.impress.co.jp/img/ktw/docs/2157/164/04_m.jpg",
+      "https://asset.watch.impress.co.jp/img/ktw/docs/2157/164/05_m.jpg",
+      "https://asset.watch.impress.co.jp/img/ktw/docs/2157/164/06_m.jpg"
+    ]
   }
 ]

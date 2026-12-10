@@ -1,5 +1,40 @@
 [
   {
+    "id": "1158ef341269dc4e",
+    "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-10T06:56:00.000Z"
+  },
+  {
+    "id": "d96a1e5a2c62d085",
+    "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU90818181/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-10T04:00:15.000Z"
+  },
+  {
+    "id": "18b3b450ebf8ba91",
+    "title": "キーエンス製VT STUDIOにおける複数の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU96566295/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-10T04:00:00.000Z"
+  },
+  {
+    "id": "39050f966fb1fbc4",
+    "title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU98062224/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-10T03:30:00.000Z"
+  },
+  {
+    "id": "125ac358826dbe78",
+    "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性",
+    "url": "https://jvn.jp/jp/JVN20337390/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
     "id": "0403c81c767329fa",
     "title": "Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）",
     "url": "https://jvn.jp/vu/JVNVU94419353/",
