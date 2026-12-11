@@ -1,5 +1,26 @@
 [
   {
+    "id": "6b0202efd3fe1077",
+    "title": "東芝テック製複合機における安全ではない初期設定の問題",
+    "url": "https://jvn.jp/vu/JVNVU95465400/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-11T04:00:00.000Z"
+  },
+  {
+    "id": "22e321758e9b0fb4",
+    "title": "GROWIにおける権限チェックの欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN08613919/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-11T03:00:00.000Z"
+  },
+  {
+    "id": "4fd3a3187446be88",
+    "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+    "url": "https://jvn.jp/vu/JVNVU95366678/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
     "id": "1158ef341269dc4e",
     "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
     "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
