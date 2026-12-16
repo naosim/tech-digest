@@ -1,5 +1,50 @@
 [
   {
+    "id": "3ecbab9466b24839",
+    "title": "件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を",
+    "url": "https://internet.watch.impress.co.jp/docs/news/2164771.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-15T03:02:50.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Finternet.watch.impress.co.jp%2Fdocs%2Fnews%2F2164771.html"
+  },
+  {
+    "id": "bcc9341a5dc892ad",
+    "title": "[石川温の「スマホ業界 Watch」] アップル初のスマートディスプレイ「HomeView」が日本語対応、他社AI開放で見えた新たな可能性",
+    "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2164130.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-15T02:45:31.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fdocs%2Fcolumn%2Fishikawa%2F2164130.html"
+  },
+  {
+    "id": "257fd1047eb5f318",
+    "title": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話 - Speee DEVELOPER BLOG",
+    "url": "https://tech.speee.jp/entry/rethink-the-question",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-15T02:31:49.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech.speee.jp%2Fentry%2Frethink-the-question"
+  },
+  {
+    "id": "bcbf9033c32df4d6",
+    "title": "JavaScriptで偏りのない乱数生成ツールを作った話（crypto.getRandomValues ＋ Fisher-Yates）",
+    "url": "https://zenn.dev/keisanmaster/articles/4c8a3f73d3e656",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-15T02:26:15.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--XtVA5789--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:JavaScript%25E3%2581%25A7%25E5%2581%258F%25E3%2582%258A%25E3%2581%25AE%25E3%2581%25AA%25E3%2581%2584%25E4%25B9%25B1%25E6%2595%25B0%25E7%2594%259F%25E6%2588%2590%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%25EF%25BC%2588crypto.getRandomValues%2520%25EF%25BC%258B%2520Fis...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:keisanmaster%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q3NGVjZGM3NDIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "bb9d3510029b6168",
+    "title": "求人マッチのスコアが、テストでは満点、実際の求人20件ではコイン投げ以下だった話",
+    "url": "https://zenn.dev/matt_cheegyuu/articles/2341424fe7213c",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-15T02:23:14.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--VA039Y-D--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25B1%2582%25E4%25BA%25BA%25E3%2583%259E%25E3%2583%2583%25E3%2583%2581%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25B3%25E3%2582%25A2%25E3%2581%258C%25E3%2580%2581%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A7%25E3%2581%25AF%25E6%25BA%2580%25E7%2582%25B9%25E3%2580%2581%25E5%25AE%259F%25E9%259A%259B%25E3%2581%25AE%25E6%25B1%2582%25E4%25BA%25BA20%25E4%25BB%25B6%25E3%2581%25A7%25E3%2581%25AF%25E3%2582%25B3%25E3%2582%25A4%25E3%2583%25B3%25E6%258A%2595%25E3%2581%2592%25E4%25BB%25A5%25E4%25B8%258B%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Matt%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSzFLQTJaMVFhekZvc2xuVnQ5dTdGd1R3MjA3ZlFhcFRBemx5NjFJSzRxQnhMZzliZXg9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
     "id": "f7cb696b6cdbfa74",
     "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
     "url": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
