@@ -1,5 +1,229 @@
 [
   {
+    "id": "8bf90e8b5bfbcd45",
+    "title": "Hinemosにおける認証不備の脆弱性",
+    "url": "https://jvn.jp/jp/JVN11272932/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T07:00:00.000Z"
+  },
+  {
+    "id": "86eb40201546cb0d",
+    "title": "Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性",
+    "url": "https://jvn.jp/jp/JVN57289356/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T03:00:15.000Z"
+  },
+  {
+    "id": "5235e2e63b7caabd",
+    "title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+    "url": "https://jvn.jp/jp/JVN11335265/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T03:00:00.000Z"
+  },
+  {
+    "id": "87aee6014c7453ea",
+    "title": "Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
+    "url": "https://jvn.jp/vu/JVNVU92029921/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T02:00:40.000Z"
+  },
+  {
+    "id": "3f822be617bb0bbe",
+    "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）",
+    "url": "https://jvn.jp/vu/JVNVU92950774/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T02:00:30.000Z"
+  },
+  {
+    "id": "d0d8b94767c60fc6",
+    "title": "SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU91150771/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T02:00:20.000Z"
+  },
+  {
+    "id": "ca2fada9784d3486",
+    "title": "SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU91554235/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T02:00:10.000Z"
+  },
+  {
+    "id": "925e742d5373135c",
+    "title": "MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU90965513/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-16T02:00:00.000Z"
+  },
+  {
+    "id": "075d5c4159d78441",
+    "title": "Weekly Report: Sambaに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "4ecb901ccde8e634",
+    "title": "Weekly Report: MongoDBに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "a03bc341f6d097af",
+    "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "a9c15642ffa49263",
+    "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "068e604b8fd034a3",
+    "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "b402142854d1256d",
+    "title": "Weekly Report: Unboundに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "697317d998c22e5b",
+    "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "98790352293860ea",
+    "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "5387b79c2cfc240e",
+    "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "a4c831cfb275c847",
+    "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "cf7dfeb8ddb44986",
+    "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "b032e878a71b91b5",
+    "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "37dadb48fdf29b52",
+    "title": "Weekly Report: Google Chromeに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "4e7d8512bcaec0d1",
+    "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "37de82ceaa355901",
+    "title": "Weekly Report: 複数のSAP製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "835242233a3c9922",
+    "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "42517637b0b08a58",
+    "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "c9994ed77fba6f3d",
+    "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "7453b982e17fbb08",
+    "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "882cda5b51f79bea",
+    "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "98fefa85b0366ac1",
+    "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "0665cc9504a5d5fa",
+    "title": "Weekly Report: 複数のアドビ製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "cbb5ebf5a31ee8ca",
+    "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
+    "id": "e37b881f7ad09687",
+    "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-16T00:09:00.000Z"
+  },
+  {
     "id": "a5a3679e0c2365e6",
     "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
     "url": "https://jvn.jp/jp/JVN73724633/",
