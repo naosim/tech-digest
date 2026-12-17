@@ -1,5 +1,12 @@
 [
   {
+    "id": "5d6efcc635f03694",
+    "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-17T06:50:00.000Z"
+  },
+  {
     "id": "26eaa27b2da1f243",
     "title": "三菱電機製GX Works3における認証回避の脆弱性",
     "url": "https://jvn.jp/vu/JVNVU91053774/",
@@ -26,6 +33,13 @@
     "url": "https://jvn.jp/vu/JVNVU97767394/",
     "source": "JVN 新着・更新情報",
     "publishedAt": "2026-12-17T00:30:00.000Z"
+  },
+  {
+    "id": "9da65a25b56814ab",
+    "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+    "source": "IPA 重要なセキュリティ情報",
+    "publishedAt": "2026-12-16T15:00:00.000Z"
   },
   {
     "id": "8bf90e8b5bfbcd45",
