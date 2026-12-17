@@ -1,16 +1,5 @@
 [
   {
-    "id": "4edbd443f0a0511b",
-    "title": "ウィークリー新着いいねランキング【毎週更新】",
-    "url": "https://qiita.com/figueiredoluiz/items/d54695be04d1e533b05b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-11-21T10:56:29.000Z",
-    "status": "completed",
-    "category": "TUTORIAL",
-    "summary": "開発者向けに、直訳調を避けた自然な日本語で要約します。\n\n本記事は、直近7日間の投稿記事をランキング付けし、AI エージェントの活用について解説しています。特に、開発コストの低下やコードレビューの効率化など、実務的なメリットが強調されています。また、具体的なツールや機能例（RAG スクリプト、AWS 構成図など）も紹介されており、技術的な知識が必要な方にも参考になる内容となっています。\n\n結論として、AI エージェントを適切に導入することで、開発コスト削減と生産性向上が見込めることが示されています。\n\n方法として、Python のコード自作や AWS の構成図の作成など、具体的な手順を示唆しています。また、実装時の注意点として、特定のツールとの連携や誤解を防ぐための確認も推奨されています。\n\n本文には、専門用語は必要とありますが、一般的な概念を簡潔に説明しています。最終的な推奨は、開発者向けに適切なツールを活用し、効率化を図ることです。",
-    "imageUrls": []
-  },
-  {
     "id": "aaf8920bceb4660a",
     "title": "【フロントエンド】デイリー新着いいねランキング【毎日更新】",
     "url": "https://qiita.com/figueiredoluiz/items/c33336da7d1bb7b1dc88?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -14253,5 +14242,14 @@
     "publishedAt": "2026-11-10T17:05:41.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fpc.watch.impress.co.jp%2Fdocs%2Fnews%2F2155080.html"
+  },
+  {
+    "id": "7cdb7bce57e0f2b3",
+    "title": "Dependabot alerts will pause on inactive repositories - GitHub Changelog",
+    "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T15:15:12.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.blog%2Fchangelog%2F2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories%2F"
   }
 ]
