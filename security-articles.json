@@ -1,5 +1,33 @@
 [
   {
+    "id": "26eaa27b2da1f243",
+    "title": "三菱電機製GX Works3における認証回避の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU91053774/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-17T03:30:00.000Z"
+  },
+  {
+    "id": "c1a14f8f54051751",
+    "title": "ヤマハ製無線LANアクセスポイントにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN33903110/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-17T03:00:15.000Z"
+  },
+  {
+    "id": "54ad130f3b8b8178",
+    "title": "GroupSessionにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN10589590/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-17T03:00:00.000Z"
+  },
+  {
+    "id": "496f3c6ee3ed5a3d",
+    "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU97767394/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-17T00:30:00.000Z"
+  },
+  {
     "id": "8bf90e8b5bfbcd45",
     "title": "Hinemosにおける認証不備の脆弱性",
     "url": "https://jvn.jp/jp/JVN11272932/",
