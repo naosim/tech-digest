@@ -1,5 +1,19 @@
 [
   {
+    "id": "e5922aa435785ac8",
+    "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）",
+    "url": "https://jvn.jp/vu/JVNVU94611426/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-17T23:45:00.000Z"
+  },
+  {
+    "id": "5cba00e43b3dd7e1",
+    "title": "PHPの脆弱性対策について（2026年12月）",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
+    "source": "IPA 重要なセキュリティ情報",
+    "publishedAt": "2026-12-17T15:00:00.000Z"
+  },
+  {
     "id": "5d6efcc635f03694",
     "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
     "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
