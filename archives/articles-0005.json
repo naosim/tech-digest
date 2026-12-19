@@ -1,5 +1,157 @@
 [
   {
+    "id": "cda73f1a3cd62217",
+    "title": "12月に修正されたPHPの脆弱性についてまとめてみた - piyolog",
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T22:58:25.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fpiyolog.hatenadiary.jp%2Fentry%2F2026%2F12%2F18%2F073854"
+  },
+  {
+    "id": "651f7d17168cc2a5",
+    "title": "Claudeの入出力をAnthropicに残さない「ゼロデータ保持」　外部サービスにも対象拡大",
+    "url": "https://japan.cnet.com/article/35256564/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T22:46:23.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256564%2F"
+  },
+  {
+    "id": "30fd88367d439fdb",
+    "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T22:19:10.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2612%2F18%2F2000004168%2F"
+  },
+  {
+    "id": "64da6f56eca47043",
+    "title": "Announcing TypeScript 7.1 - TypeScript",
+    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T22:17:48.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fdevblogs.microsoft.com%2Ftypescript%2Fannouncing-typescript-7-1%2F"
+  },
+  {
+    "id": "92e23f906949209e",
+    "title": "【西川和久の不定期コラム】 1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた",
+    "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T22:15:43.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fpc.watch.impress.co.jp%2Fdocs%2Fcolumn%2Fnishikawa%2F2165716.html"
+  },
+  {
+    "id": "5a113dc404e1624a",
+    "title": "競馬予測モデルを作ったけど、オッズが強すぎる。昔からこんなに当たってたのか、JRAの40年分を調べてみた",
+    "url": "https://qiita.com/KiNShiR/items/f924218f8d7de641f67d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:14:12.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "fad31eb01bf2d389",
+    "title": "ツムツムスコア上限エラーの原因を振り返る【32bit整数の上限】",
+    "url": "https://qiita.com/mizumu/items/ede402d5f595f61a943b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:14:12.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "424e3f0dc7f1a937",
+    "title": "動画をゼロから作る？いや、99種類の見本から選ぶだけでいいぞ！Claude Code × Lemo-Opuscar でアニメ動画を作ってみた",
+    "url": "https://qiita.com/izumi_ryousuke/items/15a258ea5c61730146a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:13:52.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "af9a27f9d6fbbdfb",
+    "title": "一覧画面の列は、足すより消すほうが難しい",
+    "url": "https://qiita.com/aya-kato/items/c69cab2bb557beabcc1e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:13:45.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "a8af83179dfecce1",
+    "title": "ADK のツールを MCP サーバーに切り出す",
+    "url": "https://qiita.com/tkjaui/items/0c524bc6da18c35c2ef7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:11:46.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "ce2a17c8146c508f",
+    "title": "家庭用タイトルのローンチで経験した、ネイティブアプリとは違う上流工程連携の記録",
+    "url": "https://qiita.com/CS-HK91/items/bac7cf7ae0c2e74a556a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:08:50.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "3298dc60fbfa2723",
+    "title": "セル・オートマトンで雪を作り、加工でいい感じに降らせる",
+    "url": "https://qiita.com/ikdmdk/items/5dbccbcd70449297ba5c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:07:24.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "de9ef89eb9e282a0",
+    "title": "Vercel AI SDK を参考に ― 既存の Java + Vue 3 チャット基盤に Generative UI を自作で入れてみた",
+    "url": "https://qiita.com/emiko_morita/items/c1e8051bc330e7408162?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:06:27.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "7c692ceadf1ab1c7",
+    "title": "AlphaFold3でEGFR–ゲフィチニブ複合体を予測し、結晶構造（PDB 4I22）と比べてみた",
+    "url": "https://qiita.com/hiroki_nishio/items/ce24545a7ae000127a34?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:06:25.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "de7224deba2452f1",
+    "title": "ハッカソンで見る技術の無駄遣い",
+    "url": "https://qiita.com/kurazu/items/f482e7076530e4206d44?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-17T22:04:50.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "008360f7ab506b07",
+    "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+    "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T22:02:40.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Fpandanoir%2Farticles%2Fpayment-token-official-name"
+  },
+  {
+    "id": "44a40bc3b0595a7a",
+    "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+    "url": "https://gigazine.net/news/20261218-opensky/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T22:00:42.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261218-opensky%2F"
+  },
+  {
+    "id": "bcf15852077dae16",
+    "title": "ラックサーバーを自宅用に買って初期化したら、いきなり詰んだ話",
+    "url": "https://ascii.jp/elem/000/004/460/4460490/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T21:35:18.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fascii.jp%2Felem%2F000%2F004%2F460%2F4460490%2F"
+  },
+  {
     "id": "59d9a1fe78b14cc2",
     "title": "Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
     "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
@@ -149,6 +301,15 @@
     "publishedAt": "2026-12-17T14:03:51.000Z",
     "status": "pending",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Mm7mTDeI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%258C%25AB%25E5%25BA%2597%25E9%2595%25B7%25E3%2581%25AF%25E3%2582%25B4%25E3%2583%25AD%25E3%2582%25B4%25E3%2583%25AD%25E3%2580%2582PC%25E7%25B5%2584%25E3%2581%25BF%25E7%25AB%258B%25E3%2581%25A6%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25A7%25E5%2586%25B7%25E5%258D%25B4%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2586%25E8%25A6%258B%25E3%2581%259B%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%2595%25B7%25E6%25B4%25B2%25E6%25B8%25AF%25E7%2594%25BA%25E9%259B%25BB%25E6%25B0%2597%25E5%25B7%25A5%25E4%25BA%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZjODk2OTBhMzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "27fb216c0b8cb1d1",
+    "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+    "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T14:01:23.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.ipa.go.jp%2Fsecurity%2Fanshin%2Fheads-up%2Falert20261217.html"
   },
   {
     "id": "715595f5939692a3",
@@ -364,6 +525,15 @@
     "publishedAt": "2026-12-17T09:31:31.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261217-hermes-agent-mobile-app%2F"
+  },
+  {
+    "id": "fb354adc84883f55",
+    "title": "今年使ったGo周りの技術スタック",
+    "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T09:31:17.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Faqyuki%2Farticles%2F2026-go-tech-stack"
   },
   {
     "id": "2dedb7fcfb0c3b81",
@@ -1535,6 +1705,15 @@
     "publishedAt": "2026-12-16T05:23:29.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftype.jp%2Fet%2Ffeature%2F32323%2F"
+  },
+  {
+    "id": "ec770b27d2613c4b",
+    "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
+    "url": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-16T05:16:13.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fengineers.ntt.com%2Fentry%2F202612-cognium-world-model%2Fentry"
   },
   {
     "id": "58fd8e4ed2463bdb",
