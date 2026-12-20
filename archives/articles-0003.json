@@ -1,14 +1,5 @@
 [
   {
-    "id": "1796549a0ee4d993",
-    "title": "【特集】 DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
-    "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-03T21:36:18.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fpc.watch.impress.co.jp%2Fdocs%2Ftopic%2Ffeature%2F2161822.html"
-  },
-  {
     "id": "fc62498e785a5150",
     "title": "ブラウザで SQL を動かしたら、無限ループで画面が固まった。Worker と 5 秒で止める",
     "url": "https://zenn.dev/a1221/articles/browser-sqlite-wasm-worker-timeout-csp",
@@ -10689,6 +10680,18 @@
     "status": "completed",
     "category": "TUTORIAL",
     "summary": "開発者向けに自然な日本語で要約します。\n\nこの記事は、6Go のユーザーリストを公開し、直訳調を避けた自然な表現を推奨しています。投稿履歴のランキング基準として、直近 24 時間の投稿記事を集計し、いいね数の多い順に上位を提示しています。特に「フロントエンド」タグに関連する生成 AI や LLM の関連記事も注目されています。\n\n結論として、開発者向けに簡潔で読みやすく、専門用語は必要でないよう調整した文章を作成することが推奨されます。投稿履歴の管理やランキング基準の理解を明確にすることで、適切なコンテンツを選択できるようになります。\n\n方法としては、直訳調を避けた自然な日本語の表現を採用し、ユーザーの関心を喚起する構成が重要です。具体的な技術的な詳細は、記事内容に基づき補足せず、必要な場合のみ説明します。\n\n本文には情報がない項目は推測せず「本文に記載なし」とします。要約の視点として、解決する課題は開発者向けに自然な表現を提案することです。手順や仕組みは、投稿履歴の管理やランキング基準の理解に基づいています。実践時の注意点も、簡潔で読みやすく構成されています。",
+    "imageUrls": []
+  },
+  {
+    "id": "66339e6941578f15",
+    "title": "GitHub - mitaku/andon: A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make.",
+    "url": "https://github.com/mitaku/andon",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T10:52:10.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.com%2Fmitaku%2Fandon",
+    "category": "RELEASE",
+    "summary": "# 開発者向け：AI によるソフトウェア工場と「 selective dark factory」の仕組み\n\nこの技術は、開発者が個人で複数のコードエージェントを管理する「ソフトウェア工場」として設計されたものです。従来のプロジェクト管理システムとは異なり、エージェントが Kanban の課題を実装・レビュー・マージまで処理し、オーナーは特定の決断のみを行うという設計です。\n\n## 課題と解決方法\n課題は、プロジェクトごとの課題やルーチン管理の自動化化です。開発者はエージェントの運用を継続させながら、merge や irreversible リスクの判断を完全に自己責任にします。この仕組みは、開発者がコントロールできる範囲内で問題を解決し、外部への約束や不可逆的なリスクを自分で決定する設計です。\n\n## 技術の仕組み\n「 selective dark factory」と呼ばれるのは、人間の介入が必要な決断は除外されることで、システム自体が自動処理を行う設計です。エージェントはコードを処理し、レビューAgent が判断を渡しますが、最終的な決定は人間のみが行うという構造です。この設計は、開発者が自身の業務を継続させながら、ツールと環境の管理を自動化するものです。\n\n## 推奨事項\n開発者は、このシステムを個人用のツールとして導入することで、コードエージェントの運用を効率化し、プロジェクト全体の管理を簡素化できます。ただし、すべての機能は実験段階であり、バージョン変更やアップグレードには注意が必要です。",
     "imageUrls": []
   }
 ]

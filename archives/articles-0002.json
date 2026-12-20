@@ -1,17 +1,5 @@
 [
   {
-    "id": "66339e6941578f15",
-    "title": "GitHub - mitaku/andon: A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make.",
-    "url": "https://github.com/mitaku/andon",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T10:52:10.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.com%2Fmitaku%2Fandon",
-    "category": "RELEASE",
-    "summary": "# 開発者向け：AI によるソフトウェア工場と「 selective dark factory」の仕組み\n\nこの技術は、開発者が個人で複数のコードエージェントを管理する「ソフトウェア工場」として設計されたものです。従来のプロジェクト管理システムとは異なり、エージェントが Kanban の課題を実装・レビュー・マージまで処理し、オーナーは特定の決断のみを行うという設計です。\n\n## 課題と解決方法\n課題は、プロジェクトごとの課題やルーチン管理の自動化化です。開発者はエージェントの運用を継続させながら、merge や irreversible リスクの判断を完全に自己責任にします。この仕組みは、開発者がコントロールできる範囲内で問題を解決し、外部への約束や不可逆的なリスクを自分で決定する設計です。\n\n## 技術の仕組み\n「 selective dark factory」と呼ばれるのは、人間の介入が必要な決断は除外されることで、システム自体が自動処理を行う設計です。エージェントはコードを処理し、レビューAgent が判断を渡しますが、最終的な決定は人間のみが行うという構造です。この設計は、開発者が自身の業務を継続させながら、ツールと環境の管理を自動化するものです。\n\n## 推奨事項\n開発者は、このシステムを個人用のツールとして導入することで、コードエージェントの運用を効率化し、プロジェクト全体の管理を簡素化できます。ただし、すべての機能は実験段階であり、バージョン変更やアップグレードには注意が必要です。",
-    "imageUrls": []
-  },
-  {
     "id": "c416762d7429c985",
     "title": "「AIが私を追い越した」　リーマン予想「証明」の数学者自身も驚き：朝日新聞",
     "url": "https://www.asahi.com/articles/ASVCP2WB0VCPDIFI008M.html",
@@ -14249,5 +14237,14 @@
     "publishedAt": "2026-11-10T15:08:15.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2FDingu-suke%2Fitems%2Fb5318ef2040a9f59224a"
+  },
+  {
+    "id": "c99a86fc08dcc339",
+    "title": "AI画像編集で「生成は成功したのに結果が残らない」問題に向き合った話",
+    "url": "https://zenn.dev/coderlim/articles/650f1b108ddec3",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-10T14:59:46.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--g5EzAOUr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%2594%25BB%25E5%2583%258F%25E7%25B7%25A8%25E9%259B%2586%25E3%2581%25A7%25E3%2580%258C%25E7%2594%259F%25E6%2588%2590%25E3%2581%25AF%25E6%2588%2590%25E5%258A%259F%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AB%25E7%25B5%2590%25E6%259E%259C%25E3%2581%258C%25E6%25AE%258B%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E5%2595%258F%25E9%25A1%258C%25E3%2581%25AB%25E5%2590%2591%25E3%2581%258D%25E5%2590%2588%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:CoderLim%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2VVWnZkN3MyTE9kem9IZ0dNcXVJXzZMSS1kZFh0Mkdnc1A1a244ajdwTlZibWlCYz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]
