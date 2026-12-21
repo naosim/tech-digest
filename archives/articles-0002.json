@@ -1,32 +1,5 @@
 [
   {
-    "id": "c416762d7429c985",
-    "title": "「AIが私を追い越した」　リーマン予想「証明」の数学者自身も驚き：朝日新聞",
-    "url": "https://www.asahi.com/articles/ASVCP2WB0VCPDIFI008M.html",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T10:01:36.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.asahi.com%2Farticles%2FASVCP2WB0VCPDIFI008M.html",
-    "category": "RELEASE",
-    "summary": "# 課題と結論\n\nこの記事は、数学者が「リーマン予想」を証明したという重大な成果を報告しています。リーマン予想は素数の分布の規則性を予測する難問であり、数学界に衝撃を与える発表です。証明の正しい性については、数学者の背景やその証明方法について詳しく説明されています。\n\n# 方法\n\n証明の正確性は、数学者の専門知識と計算能力によって確認されます。論文では、リーマン予想の性質と証明の構造について詳細な説明が記載されています。また、この結果は数学界に大きな影響を与える可能性を示しています。\n\n# 結論\n\n数学者が証明した結果は、素数の分布の規則性を正確に予測する理論的枠組みを強化する重要な成果となります。この研究成果は、数学研究の進展や関連分野への影響を期待されます。",
-    "imageUrls": [
-      "https://profile-image.kraken.asahi.com/98ccaec47b4239f9882e38d48cc6ecf263d9b721c6ac7cb372df02e5c543423c"
-    ]
-  },
-  {
-    "id": "2dadee3887ab35b9",
-    "title": "pgvectorのHNSWでテナント絞り込みすると検索が0件になる問題と対策",
-    "url": "https://qiita.com/takumi_engineer/items/142ca7088f13f006da82?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-11-21T09:51:37.000Z",
-    "status": "completed",
-    "category": "RELEASE",
-    "summary": "# 課題と解決法：マルチテナントのRAG検索対策\n\n**課題**: pgvector のHNSWインデックスでは、WHERE条件付きのLIMITで件数が不足する問題が発生し、テキスト検索の精度を低下します。\n\n**結論**: 反復スキャンをトランザクション内で設定し、件数不足をログで検知することで、マルチテナント環境での検索結果の正確性を確保できます。\n\n**方法**:\n1. PostgreSQLのクエリトランザクション内へ`SET LOCAL hnsw.iterative_scan = strict_order`を設定する。\n2. 検索処理のロジックに制限された条件を適用し、件数不足時にログ出力を行う。\n3. 小型テナントと大型テナントの両方を検証する手順を実行する。\n\n本文には具体的なコード例や設定値が含まれているため、上記の構成で要約できます。",
-    "imageUrls": [
-      "https://cdn.qiita.com/assets/public/advent_calendar/image-advent_calendar_being_held-bafa166cb2e60037f5e4ba3599642d8f.png"
-    ]
-  },
-  {
     "id": "5b613436a5f0ae06",
     "title": "ECSのアプリへSSMを使ったポートフォワーディングでアクセスする",
     "url": "https://qiita.com/har1101/items/9b6902c42a637117798a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -14246,5 +14219,22 @@
     "publishedAt": "2026-11-10T14:59:46.000Z",
     "status": "completed",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--g5EzAOUr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%2594%25BB%25E5%2583%258F%25E7%25B7%25A8%25E9%259B%2586%25E3%2581%25A7%25E3%2580%258C%25E7%2594%259F%25E6%2588%2590%25E3%2581%25AF%25E6%2588%2590%25E5%258A%259F%25E3%2581%2597%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AB%25E7%25B5%2590%25E6%259E%259C%25E3%2581%258C%25E6%25AE%258B%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E5%2595%258F%25E9%25A1%258C%25E3%2581%25AB%25E5%2590%2591%25E3%2581%258D%25E5%2590%2588%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:CoderLim%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS2VVWnZkN3MyTE9kem9IZ0dNcXVJXzZMSS1kZFh0Mkdnc1A1a244ajdwTlZibWlCYz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "bfec6bce6e3a8878",
+    "title": "Windowsに挑むAIネイティブOS「KORA」、元Cyanogen創業者らが発表",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2155269.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T14:19:08.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fpc.watch.impress.co.jp%2Fdocs%2Fnews%2F2155269.html"
+  },
+  {
+    "id": "07ff2a46580fe4ab",
+    "title": "Claude Codeが「私が言っていない同意」を書いて、それに従って動く — 自分のログで数えてみた（解析①）",
+    "url": "https://qiita.com/Pulsar-K/items/4abdd463cdc2e1c55e3d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-11-10T14:15:49.000Z",
+    "status": "pending"
   }
 ]

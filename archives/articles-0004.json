@@ -1,23 +1,5 @@
 [
   {
-    "id": "2e33d20c6d67f209",
-    "title": "Windows 11、ついにレガシーBIOS対応終了　古いPCは注意",
-    "url": "https://ascii.jp/elem/000/004/460/4460858/",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-15T01:25:25.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fascii.jp%2Felem%2F000%2F004%2F460%2F4460858%2F"
-  },
-  {
-    "id": "b2584fc49ae49619",
-    "title": "TypeScript 7.0への更新を、2つのOSSでマージして1つで見送った理由",
-    "url": "https://zenn.dev/yusuke_shiki/articles/typescript-7-compiler-api-in-tests",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-15T01:21:36.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--fB-lMWvs--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TypeScript%25207.0%25E3%2581%25B8%25E3%2581%25AE%25E6%259B%25B4%25E6%2596%25B0%25E3%2582%2592%25E3%2580%25812%25E3%2581%25A4%25E3%2581%25AEOSS%25E3%2581%25A7%25E3%2583%259E%25E3%2583%25BC%25E3%2582%25B8%25E3%2581%2597%25E3%2581%25A61%25E3%2581%25A4%25E3%2581%25A7%25E8%25A6%258B%25E9%2580%2581%25E3%2581%25A3%25E3%2581%259F%25E7%2590%2586%25E7%2594%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25BF%2597%25E5%25B2%2590%25E5%258B%2587%25E4%25BB%258B%2520%252F%2520Yusuke%2520Shiki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3N2FkZjAzYjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "e409aaae314ed61a",
     "title": "法案成立前に実装した。Shopify領収書アプリの消費税1%対応の設計",
     "url": "https://zenn.dev/votepurchase/articles/fa7d1f92049ee4",
@@ -8721,5 +8703,23 @@
     "publishedAt": "2026-12-03T21:36:18.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fpc.watch.impress.co.jp%2Fdocs%2Ftopic%2Ffeature%2F2161822.html"
+  },
+  {
+    "id": "fc62498e785a5150",
+    "title": "ブラウザで SQL を動かしたら、無限ループで画面が固まった。Worker と 5 秒で止める",
+    "url": "https://zenn.dev/a1221/articles/browser-sqlite-wasm-worker-timeout-csp",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-03T21:35:02.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--dQ-e1I9f--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A7%2520SQL%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E7%2584%25A1%25E9%2599%2590%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2597%25E3%2581%25A7%25E7%2594%25BB%25E9%259D%25A2%25E3%2581%258C%25E5%259B%25BA%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2582Worker%2520%25E3%2581%25A8%25205%2520%25E7%25A7%2592%25E3%2581%25A7%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:devtoolkits.app%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZkY2RlMmQ0ZDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "14a0c9122881a1dc",
+    "title": "Hyperliquid の WebSocket API を Node.js と TypeScript で購読する（板と約定）",
+    "url": "https://zenn.dev/siebly/articles/2c2fc539e98a9a",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-03T21:23:08.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--wjujXJLH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Hyperliquid%2520%25E3%2581%25AE%2520WebSocket%2520API%2520%25E3%2582%2592%2520Node.js%2520%25E3%2581%25A8%2520TypeScript%2520%25E3%2581%25A7%25E8%25B3%25BC%25E8%25AA%25AD%25E3%2581%2599%25E3%2582%258B%25EF%25BC%2588...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Siebly%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]

@@ -1,23 +1,5 @@
 [
   {
-    "id": "fc62498e785a5150",
-    "title": "ブラウザで SQL を動かしたら、無限ループで画面が固まった。Worker と 5 秒で止める",
-    "url": "https://zenn.dev/a1221/articles/browser-sqlite-wasm-worker-timeout-csp",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-03T21:35:02.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--dQ-e1I9f--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A7%2520SQL%2520%25E3%2582%2592%25E5%258B%2595%25E3%2581%258B%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E7%2584%25A1%25E9%2599%2590%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2597%25E3%2581%25A7%25E7%2594%25BB%25E9%259D%25A2%25E3%2581%258C%25E5%259B%25BA%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E3%2580%2582Worker%2520%25E3%2581%25A8%25205%2520%25E7%25A7%2592%25E3%2581%25A7%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:devtoolkits.app%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZkY2RlMmQ0ZDEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
-    "id": "14a0c9122881a1dc",
-    "title": "Hyperliquid の WebSocket API を Node.js と TypeScript で購読する（板と約定）",
-    "url": "https://zenn.dev/siebly/articles/2c2fc539e98a9a",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-03T21:23:08.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--wjujXJLH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Hyperliquid%2520%25E3%2581%25AE%2520WebSocket%2520API%2520%25E3%2582%2592%2520Node.js%2520%25E3%2581%25A8%2520TypeScript%2520%25E3%2581%25A7%25E8%25B3%25BC%25E8%25AA%25AD%25E3%2581%2599%25E3%2582%258B%25EF%25BC%2588...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Siebly%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvcy5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "3e99998ad09fc66a",
     "title": "Hono CLI を使ってみた",
     "url": "https://zenn.dev/mini_bg_pro_n/articles/5b451dae5aa985",
@@ -10693,5 +10675,32 @@
     "category": "RELEASE",
     "summary": "# 開発者向け：AI によるソフトウェア工場と「 selective dark factory」の仕組み\n\nこの技術は、開発者が個人で複数のコードエージェントを管理する「ソフトウェア工場」として設計されたものです。従来のプロジェクト管理システムとは異なり、エージェントが Kanban の課題を実装・レビュー・マージまで処理し、オーナーは特定の決断のみを行うという設計です。\n\n## 課題と解決方法\n課題は、プロジェクトごとの課題やルーチン管理の自動化化です。開発者はエージェントの運用を継続させながら、merge や irreversible リスクの判断を完全に自己責任にします。この仕組みは、開発者がコントロールできる範囲内で問題を解決し、外部への約束や不可逆的なリスクを自分で決定する設計です。\n\n## 技術の仕組み\n「 selective dark factory」と呼ばれるのは、人間の介入が必要な決断は除外されることで、システム自体が自動処理を行う設計です。エージェントはコードを処理し、レビューAgent が判断を渡しますが、最終的な決定は人間のみが行うという構造です。この設計は、開発者が自身の業務を継続させながら、ツールと環境の管理を自動化するものです。\n\n## 推奨事項\n開発者は、このシステムを個人用のツールとして導入することで、コードエージェントの運用を効率化し、プロジェクト全体の管理を簡素化できます。ただし、すべての機能は実験段階であり、バージョン変更やアップグレードには注意が必要です。",
     "imageUrls": []
+  },
+  {
+    "id": "c416762d7429c985",
+    "title": "「AIが私を追い越した」　リーマン予想「証明」の数学者自身も驚き：朝日新聞",
+    "url": "https://www.asahi.com/articles/ASVCP2WB0VCPDIFI008M.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T10:01:36.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.asahi.com%2Farticles%2FASVCP2WB0VCPDIFI008M.html",
+    "category": "RELEASE",
+    "summary": "# 課題と結論\n\nこの記事は、数学者が「リーマン予想」を証明したという重大な成果を報告しています。リーマン予想は素数の分布の規則性を予測する難問であり、数学界に衝撃を与える発表です。証明の正しい性については、数学者の背景やその証明方法について詳しく説明されています。\n\n# 方法\n\n証明の正確性は、数学者の専門知識と計算能力によって確認されます。論文では、リーマン予想の性質と証明の構造について詳細な説明が記載されています。また、この結果は数学界に大きな影響を与える可能性を示しています。\n\n# 結論\n\n数学者が証明した結果は、素数の分布の規則性を正確に予測する理論的枠組みを強化する重要な成果となります。この研究成果は、数学研究の進展や関連分野への影響を期待されます。",
+    "imageUrls": [
+      "https://profile-image.kraken.asahi.com/98ccaec47b4239f9882e38d48cc6ecf263d9b721c6ac7cb372df02e5c543423c"
+    ]
+  },
+  {
+    "id": "2dadee3887ab35b9",
+    "title": "pgvectorのHNSWでテナント絞り込みすると検索が0件になる問題と対策",
+    "url": "https://qiita.com/takumi_engineer/items/142ca7088f13f006da82?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-11-21T09:51:37.000Z",
+    "status": "completed",
+    "category": "RELEASE",
+    "summary": "# 課題と解決法：マルチテナントのRAG検索対策\n\n**課題**: pgvector のHNSWインデックスでは、WHERE条件付きのLIMITで件数が不足する問題が発生し、テキスト検索の精度を低下します。\n\n**結論**: 反復スキャンをトランザクション内で設定し、件数不足をログで検知することで、マルチテナント環境での検索結果の正確性を確保できます。\n\n**方法**:\n1. PostgreSQLのクエリトランザクション内へ`SET LOCAL hnsw.iterative_scan = strict_order`を設定する。\n2. 検索処理のロジックに制限された条件を適用し、件数不足時にログ出力を行う。\n3. 小型テナントと大型テナントの両方を検証する手順を実行する。\n\n本文には具体的なコード例や設定値が含まれているため、上記の構成で要約できます。",
+    "imageUrls": [
+      "https://cdn.qiita.com/assets/public/advent_calendar/image-advent_calendar_being_held-bafa166cb2e60037f5e4ba3599642d8f.png"
+    ]
   }
 ]
