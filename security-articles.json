@@ -1,5 +1,33 @@
 [
   {
+    "id": "cff66579ee3d8ff0",
+    "title": "Movable Typeにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN87281170/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-22T09:00:00.000Z"
+  },
+  {
+    "id": "f542c57506f6fdde",
+    "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
+    "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-22T06:58:00.000Z"
+  },
+  {
+    "id": "ee1584ed5e517467",
+    "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+    "url": "https://jvn.jp/jp/JVN76673568/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "8f5385494be468aa",
+    "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+    "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+    "source": "IPA 重要なセキュリティ情報",
+    "publishedAt": "2026-12-21T15:00:00.000Z"
+  },
+  {
     "id": "206b386fa00a309a",
     "title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
     "url": "https://jvn.jp/vu/JVNVU96673373/",

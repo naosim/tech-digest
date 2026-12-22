@@ -1,14 +1,5 @@
 [
   {
-    "id": "3e99998ad09fc66a",
-    "title": "Hono CLI を使ってみた",
-    "url": "https://zenn.dev/mini_bg_pro_n/articles/5b451dae5aa985",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-03T15:18:00.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--7pkhlGq_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Hono%2520CLI%2520%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:N%2520Akita%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2FjZjBkODQwZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "3ed0ba4271422357",
     "title": "無料で試せる！『AI Gatewayラクラク構築ガイド』～AI活用の課題を解決！～",
     "url": "https://qiita.com/t-takahisa/items/5ec49cb0cb26b95e8557?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -10701,6 +10692,39 @@
     "summary": "# 課題と解決法：マルチテナントのRAG検索対策\n\n**課題**: pgvector のHNSWインデックスでは、WHERE条件付きのLIMITで件数が不足する問題が発生し、テキスト検索の精度を低下します。\n\n**結論**: 反復スキャンをトランザクション内で設定し、件数不足をログで検知することで、マルチテナント環境での検索結果の正確性を確保できます。\n\n**方法**:\n1. PostgreSQLのクエリトランザクション内へ`SET LOCAL hnsw.iterative_scan = strict_order`を設定する。\n2. 検索処理のロジックに制限された条件を適用し、件数不足時にログ出力を行う。\n3. 小型テナントと大型テナントの両方を検証する手順を実行する。\n\n本文には具体的なコード例や設定値が含まれているため、上記の構成で要約できます。",
     "imageUrls": [
       "https://cdn.qiita.com/assets/public/advent_calendar/image-advent_calendar_being_held-bafa166cb2e60037f5e4ba3599642d8f.png"
+    ]
+  },
+  {
+    "id": "5b613436a5f0ae06",
+    "title": "ECSのアプリへSSMを使ったポートフォワーディングでアクセスする",
+    "url": "https://qiita.com/har1101/items/9b6902c42a637117798a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-11-21T09:45:32.000Z",
+    "status": "completed",
+    "category": "TUTORIAL",
+    "summary": "開発者向けに、直訳調を避けた自然でわかりやすい日本語で350〜450文字を目安に要約します。\n\n**テーマ：課題と解決策**\n最近PoCを進める際、ECSのアプリへの直接アクセスが必要な場合、認証やセキュリティ上の問題が発生する悩みがありました。インターネット公開では許されないため、ポートフォワーディングという技術を用いてデータの転送を構築しました。この方法により、本地的な端末でlocalhost:8080にアクセスし、ECS上のアプリへ接続することが可能になりました。\n\n**結論：推奨される解決策**\nポートフォワーディングを活用することで、セキュリティ上の問題なくアプリへのアクセスが可能になります。S3 VPCエンドポイントとAurora、ECSタスクロールのポリシーを適切に設定したことで、セッションマネージャーを使用し、ローカルPCから接続して成功しました。\n\n**方法：手順と仕組み**\n課題解決のために、ポートフォワーディングの仕組みを説明し、具体的な構成図を示します。まずVPC関連リソースを作成し、NATゲートウェイを不要にします。次にセキュリティグループ（SG）を3つ作成し、各サービスへのアクセスルールを設定します。ECS本体のタスク実行ロールとタスクロールポリシーをインラインポリシーとして設定し、セッションマネージャー接続も可能です。最終的にコンソールからコマンドを実行してポートフォワーディングセッションを開始し、アプリへ接続する手順が明確になります。\n\n本文には具体的なコードや詳細な設定図は記載されていませんが、推奨される構成と手順は十分に理解できます。",
+    "imageUrls": [
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F052d7d33-2e6b-4d22-a4f7-36a344d7d64d.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=200cb4d2199277b3aa645761c7e47ca3",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Ff7382044-01a5-4c56-85af-b089893980e9.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=63c64e34f9808218f1604f3277da6f3f",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fb5081666-4430-4b6a-b39c-dc58f34037d7.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=5b3ad34ea5a79e2e0113931d4fbc0b26",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F9eb064d5-c010-45ee-b794-5776f3cae4ad.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=73fae4880dd76d19351bd13c6f202dea",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F11ae3652-4818-4278-ae9b-edeabc518917.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=87b3507e0ab87c52ff9fd91b1652d493",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Ffa69de28-a2f3-4e8b-83ca-56393f3488ce.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=6defa6514bc21866b0819ab7dc4c94de",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fd0be73e4-fa10-4be0-86a5-208782d4b616.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=45275c925e6503b373038393e8744888",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F72e4f850-0353-47e9-84b8-80d69f04e616.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=6188e93989fe734c9a7979c2286b8681",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F51b2ab91-75eb-4474-9dec-43568b084a4d.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=79d7a1c614f33dd50bc4654262d6d060",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F66f9fac3-f135-4e1b-8dae-976d92878845.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=55ba35596c85b4c8eaee675a1e16eb2c",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fb6794d45-04e9-4957-a212-7e397863b6b1.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=48fbc7f40068523b361152f41a7ee922",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fcd689d03-57ea-4953-ae59-d2bce6ad5a96.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=e1d23ff1e2e5684fa75a7f17ea775e49",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F0d7bb803-c7e0-4de8-9f7c-fad8e4259b92.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=2e548c287aa0591f438d0951f8ba253a",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F23e22d91-0474-46b3-8593-401a9e73894c.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=788d39dcf12af0f3bcb5095f45836cb1",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F7e61cecd-a425-4989-87d5-a78eca7438b6.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=9ba6d3d28c2586128a0635ee7101ff34",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F896ae5c9-1743-4577-871b-c53bb793abeb.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=f6ff4f52f2f85c23852bfe143f2a4cdf",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fc383ae1c-d4ef-4245-89b9-1325bd3736a6.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=0097ac10e5eb4b39901550bd743cfad4",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F47a00b7d-aafa-4b75-a2f9-0e0bbee7db3f.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=70f53698b579fb7e4826e767ab0eb5d9",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fddbed3bd-325e-483a-b87a-e0a4d10f6ca3.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=2817041d6936632b6f363d9d504c6a67",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fc26c4fe2-70cd-4e20-bfdf-488f463c7a57.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=af8eb6399c157e5d2d14f6a310d22730",
+      "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F30d0d416-51e7-4130-943a-2f75dffbb0c2.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=266676062fe3d8e44c3ed214f8933945"
     ]
   }
 ]
