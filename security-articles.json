@@ -1,5 +1,201 @@
 [
   {
+    "id": "481a367a8cc9a036",
+    "title": "GROWIにおける情報漏えいの脆弱性",
+    "url": "https://jvn.jp/jp/JVN29322985/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-23T05:00:00.000Z"
+  },
+  {
+    "id": "d71a9711ff8c00b5",
+    "title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU92853521/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-23T04:00:00.000Z"
+  },
+  {
+    "id": "dd14a7f535ec37fc",
+    "title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+    "url": "https://jvn.jp/jp/JVN03446866/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-23T03:00:15.000Z"
+  },
+  {
+    "id": "86cd820a2b7ce5fa",
+    "title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
+    "url": "https://jvn.jp/jp/JVN15964389/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-23T03:00:00.000Z"
+  },
+  {
+    "id": "c6be978d56407ad8",
+    "title": "Weekly Report: Google Chromeに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "3a40d71bf75e8d0a",
+    "title": "Weekly Report: 複数のSonicWall製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "8f8d49279e0df744",
+    "title": "Weekly Report: ServiceNow AI Platformに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "3cde7a5cbf2d9162",
+    "title": "Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#4",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "5c71b9e056b70a1c",
+    "title": "Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#5",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "e05efa61d169e95a",
+    "title": "Weekly Report: GroupSessionに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#6",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "e7fb43e76390d9e8",
+    "title": "Weekly Report: Hinemosに認証不備の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#7",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "fc202531da909247",
+    "title": "Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#8",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "fa68f2959dd398da",
+    "title": "Weekly Report: Drupal coreに不適切な権限チェックの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#9",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "52343f9c7a768e78",
+    "title": "Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#10",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "3d6579aa0ee68c58",
+    "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#11",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "1716df5b8a9bda81",
+    "title": "Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#12",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "733d0a95a3e4b39e",
+    "title": "Weekly Report: 複数のOracle製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#13",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "013f3d80896d1925",
+    "title": "Weekly Report: GitLabにEvalインジェクションの脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#14",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "61ece217fa7a1792",
+    "title": "Weekly Report: 複数のApple製品に脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#15",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "8a183b7a369630fb",
+    "title": "Weekly Report: サイボウズ リモートサービスに重要な機能に対する認証の欠如の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#16",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "1f9407d9c39786d2",
+    "title": "Weekly Report: 決済ナビEC-CUBE決済モジュールに複数の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#17",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "c2ab13e9ca6c4aab",
+    "title": "Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#18",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "55022935f7a7f4df",
+    "title": "Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#19",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "62c614a92fba83b0",
+    "title": "Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#20",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "70690434008a9ab1",
+    "title": "Weekly Report: PHPにおける複数の脆弱性（CVE-2026-151113など）について",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#21",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "80370c906e025706",
+    "title": "Weekly Report: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#22",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "9e64c6a0eb6a1add",
+    "title": "Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23",
+    "source": "JPCERT/CC 注意喚起・緊急報告・Weekly Report",
+    "publishedAt": "2026-12-23T00:10:00.000Z"
+  },
+  {
+    "id": "e6ec61e56394947b",
+    "title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+    "url": "https://jvn.jp/vu/JVNVU99579794/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-23T00:00:00.000Z"
+  },
+  {
     "id": "cff66579ee3d8ff0",
     "title": "Movable Typeにおける複数の脆弱性",
     "url": "https://jvn.jp/jp/JVN87281170/",
