@@ -1,13 +1,5 @@
 [
   {
-    "id": "3ed0ba4271422357",
-    "title": "無料で試せる！『AI Gatewayラクラク構築ガイド』～AI活用の課題を解決！～",
-    "url": "https://qiita.com/t-takahisa/items/5ec49cb0cb26b95e8557?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-03T15:10:20.000Z",
-    "status": "pending"
-  },
-  {
     "id": "a6ebc7ae02ed193d",
     "title": "なんでも承認していたらDBにテキストを追加するだけで6秒かかるようになってしまった話",
     "url": "https://qiita.com/nprimem/items/393970c5ff287d296264?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -10726,5 +10718,16 @@
       "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2Fc26c4fe2-70cd-4e20-bfdf-488f463c7a57.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=af8eb6399c157e5d2d14f6a310d22730",
       "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F3616210%2F30d0d416-51e7-4130-943a-2f75dffbb0c2.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=266676062fe3d8e44c3ed214f8933945"
     ]
+  },
+  {
+    "id": "06c916695b5279d8",
+    "title": "社会人ドクターの経験から得られたこと，苦労したこと，そこから現在の活動につながっていること（後編）",
+    "url": "https://qiita.com/mshdtksk/items/440dbb0fce5828637411?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-11-21T09:40:15.000Z",
+    "status": "completed",
+    "category": "RELEASE",
+    "summary": "# 課題と解決方法：事例研究による業務最適化\n\n開発者向けに、直訳調を避けた自然でわかりやすい日本語で350〜450文字を目安に要約してください。次の3項目をこの順番で、指定した見出しを使って書いてください。\nテーマ：記事が扱う課題や技術は何か\n結論：記事が伝える主張、結果、または推奨は何か\n方法：課題をどう解決するか、技術がどう動くか、どのように使うか\n本文に情報がない項目は推測せず「本文に記載なし」としてください。重要な情報を保ち、専門用語は必要に応じて短く説明してください。本文が短い場合は記事にない情報を補わず、本文の長さに合わせてください。挨拶や前置きは不要です。\n要約の視点: 追加・変更された機能、対象バージョン、利用者への影響を中心にまとめてください。\n\n本文の要約：\n高須賀氏は社会人ドクターとして研究活動を開始し、博士を取得したことで事業貢献を目指した。2019 年以降、事例研究を基に業務効率化と新しい技術開発に取り組む。特に、現場の工事立会者の割当を最適化する事例研究を通じて、移動時間やスキル依存度を削減するアルゴリズムの創出を実現した。これにより、業務への貢献を証明し、専門資格（SG1, SG2）を取得した。また、累計700 人を超える学生を兼任講師として指導し、自身の志を実現する核となる技術を提供する。研究の成果は、企業とアカデミアのギャップを埋めるという目標に寄与し、未来への道を示している。",
+    "imageUrls": []
   }
 ]
