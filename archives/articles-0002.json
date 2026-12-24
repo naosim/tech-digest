@@ -1,26 +1,5 @@
 [
   {
-    "id": "293357e50a7212ac",
-    "title": "AI に記憶を自動保存させたら、最初の 2 日間で何を覚え間違えたか",
-    "url": "https://zenn.dev/nexupira/articles/527d0ef2e21cf2",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-11-21T09:16:13.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--6gIqg_78--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%25E8%25A8%2598%25E6%2586%25B6%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E4%25BF%259D%25E5%25AD%2598%25E3%2581%2595%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25202%2520%25E6%2597%25A5%25E9%2596%2593%25E3%2581%25A7%25E4%25BD%2595%25E3%2582%2592%25E8%25A6%259A%25E3%2581%2588%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E3%2581%259F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NEXUPIRA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk5OGI5YjQzNzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "category": "RELEASE",
-    "summary": "開発者向けに直訳調を避けた自然な日本語で要約します。\n\nこの記事は、小さな店舗オーナー向けの AI を設計した「確認待ちの記憶」機能について解説しています。AI が先週の価格表を再度読み取った際に、オーナーが確認しないように設計されました。この機能は、テキストのみを読み取り、候補として商品や営業時間などを付けます。パスワードや個人情報などは最初に3言語で捨てられ、既存の記憶と矛盾しないよう上書きしません。\n\n開発者自身もテスト結果に失敗した例を報告しています。例えば、「一文で返信」のルールが保存されたり、AI の発言がオーナーの発言とは異なるものを判定したりしました。また、会話ログの大半は AI が書いているため、誰が言ったかを確認する必要があります。コードの詳細と作らないもの（確信度スコアなど）は全文に留められます。\n\n結論として、設定ページではなく会話の中で判断する仕組みを採用し、論理的なルールを維持することが重要です。これにより、AI の発言を正確に処理し、顧客への誤解を防ぐことができます。",
-    "imageUrls": []
-  },
-  {
-    "id": "6e7e8a6b1cd215d8",
-    "title": "マクドナルド公式アプリのデータベースへの不正アクセスに関するお知らせとお詫び | マクドナルド公式",
-    "url": "https://www.mcdonalds.co.jp/company/info/261120a/",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T09:09:54.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.mcdonalds.co.jp%2Fcompany%2Finfo%2F261120a%2F"
-  },
-  {
     "id": "1a98175d99bad8fc",
     "title": "GitHub - fkubota/understand-mode: Claude Code の出力・PR・コードを、付箋のホワイトボードで寄り道しながら理解する /understand スキル",
     "url": "https://github.com/fkubota/understand-mode",
@@ -11547,6 +11526,15 @@
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.nikkei.com%2Farticle%2FDGXZQOGN12CY20S6A111C2000000%2F"
   },
   {
+    "id": "31857fd42097a69f",
+    "title": "AWS ハンズオン研修 2026",
+    "url": "https://speakerdeck.com/cyberagentdevelopers/2026-public",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-12T20:36:25.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Fcyberagentdevelopers%2F2026-public"
+  },
+  {
     "id": "d2d762fbffb75783",
     "title": "Announcing Rust 1.100.0 | Rust Blog",
     "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
@@ -14209,5 +14197,13 @@
     "source": "Qiita Popular",
     "publishedAt": "2026-11-10T14:02:45.000Z",
     "status": "pending"
+  },
+  {
+    "id": "26e8e92674be24ca",
+    "title": "AHC074 （HACK TO THE FUTURE 2027 予選）With AI部門のAIの使い方(暫定10位)",
+    "url": "https://qiita.com/thun-c/items/fa16332d2b18800d69b2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-11-10T14:00:46.000Z",
+    "status": "completed"
   }
 ]

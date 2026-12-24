@@ -1,21 +1,5 @@
 [
   {
-    "id": "a6ebc7ae02ed193d",
-    "title": "なんでも承認していたらDBにテキストを追加するだけで6秒かかるようになってしまった話",
-    "url": "https://qiita.com/nprimem/items/393970c5ff287d296264?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-03T15:05:32.000Z",
-    "status": "pending"
-  },
-  {
-    "id": "708d30dbc92acc3f",
-    "title": "初代DN1でCatalyst Center 3.3.1を起動する夢をみた",
-    "url": "https://qiita.com/hshimomu/items/b2bd48dc96f6ab797c9c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-03T15:02:43.000Z",
-    "status": "pending"
-  },
-  {
     "id": "5cb06c4c1cbd0481",
     "title": "E2EのPage ObjectをAIエージェントと人がシェルから叩けるCLIにした",
     "url": "https://zenn.dev/skillnote/articles/fukuli-page-object-cli",
@@ -10729,5 +10713,26 @@
     "category": "RELEASE",
     "summary": "# 課題と解決方法：事例研究による業務最適化\n\n開発者向けに、直訳調を避けた自然でわかりやすい日本語で350〜450文字を目安に要約してください。次の3項目をこの順番で、指定した見出しを使って書いてください。\nテーマ：記事が扱う課題や技術は何か\n結論：記事が伝える主張、結果、または推奨は何か\n方法：課題をどう解決するか、技術がどう動くか、どのように使うか\n本文に情報がない項目は推測せず「本文に記載なし」としてください。重要な情報を保ち、専門用語は必要に応じて短く説明してください。本文が短い場合は記事にない情報を補わず、本文の長さに合わせてください。挨拶や前置きは不要です。\n要約の視点: 追加・変更された機能、対象バージョン、利用者への影響を中心にまとめてください。\n\n本文の要約：\n高須賀氏は社会人ドクターとして研究活動を開始し、博士を取得したことで事業貢献を目指した。2019 年以降、事例研究を基に業務効率化と新しい技術開発に取り組む。特に、現場の工事立会者の割当を最適化する事例研究を通じて、移動時間やスキル依存度を削減するアルゴリズムの創出を実現した。これにより、業務への貢献を証明し、専門資格（SG1, SG2）を取得した。また、累計700 人を超える学生を兼任講師として指導し、自身の志を実現する核となる技術を提供する。研究の成果は、企業とアカデミアのギャップを埋めるという目標に寄与し、未来への道を示している。",
     "imageUrls": []
+  },
+  {
+    "id": "293357e50a7212ac",
+    "title": "AI に記憶を自動保存させたら、最初の 2 日間で何を覚え間違えたか",
+    "url": "https://zenn.dev/nexupira/articles/527d0ef2e21cf2",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-21T09:16:13.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--6gIqg_78--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%25E8%25A8%2598%25E6%2586%25B6%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E4%25BF%259D%25E5%25AD%2598%25E3%2581%2595%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25202%2520%25E6%2597%25A5%25E9%2596%2593%25E3%2581%25A7%25E4%25BD%2595%25E3%2582%2592%25E8%25A6%259A%25E3%2581%2588%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E3%2581%259F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NEXUPIRA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk5OGI5YjQzNzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "category": "RELEASE",
+    "summary": "開発者向けに直訳調を避けた自然な日本語で要約します。\n\nこの記事は、小さな店舗オーナー向けの AI を設計した「確認待ちの記憶」機能について解説しています。AI が先週の価格表を再度読み取った際に、オーナーが確認しないように設計されました。この機能は、テキストのみを読み取り、候補として商品や営業時間などを付けます。パスワードや個人情報などは最初に3言語で捨てられ、既存の記憶と矛盾しないよう上書きしません。\n\n開発者自身もテスト結果に失敗した例を報告しています。例えば、「一文で返信」のルールが保存されたり、AI の発言がオーナーの発言とは異なるものを判定したりしました。また、会話ログの大半は AI が書いているため、誰が言ったかを確認する必要があります。コードの詳細と作らないもの（確信度スコアなど）は全文に留められます。\n\n結論として、設定ページではなく会話の中で判断する仕組みを採用し、論理的なルールを維持することが重要です。これにより、AI の発言を正確に処理し、顧客への誤解を防ぐことができます。",
+    "imageUrls": []
+  },
+  {
+    "id": "6e7e8a6b1cd215d8",
+    "title": "マクドナルド公式アプリのデータベースへの不正アクセスに関するお知らせとお詫び | マクドナルド公式",
+    "url": "https://www.mcdonalds.co.jp/company/info/261120a/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T09:09:54.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.mcdonalds.co.jp%2Fcompany%2Finfo%2F261120a%2F"
   }
 ]
