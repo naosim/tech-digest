@@ -1,5 +1,485 @@
 [
   {
+    "id": "494aadbbd0b18a6d",
+    "title": "Next.js 15 + デジタル庁デザインシステム（DADS）とPostgreSQLで構築した日越B2B企業DBの設計",
+    "url": "https://zenn.dev/vnjpindex/articles/1d271f02fa850b",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T09:47:53.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Mv5UPefE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Next.js%252015%2520%252B%2520%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2583%2587%25E3%2582%25B6%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25EF%25BC%2588DADS%25EF%25BC%2589%25E3%2581%25A8PostgreSQL%25E3%2581%25A7%25E6%25A7%258B%25E7%25AF%2589%25E3%2581%2597%25E3%2581%259F%25E6%2597%25A5%25E8%25B6%258AB2B%25E4%25BC%2581%25E6%25A5%25ADDB%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:VNJP%2520INDEX%25EF%25BD%259C%25E6%2597%25A5%25E8%25B6%258AB2B%25E4%25BC%2581%25E6%25A5%25ADDB%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEyZmM2ZjUzMzMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "00df8323b67c4295",
+    "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
+    "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T09:44:22.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261224-chatgpt-codex-sound-generation%2F"
+  },
+  {
+    "id": "9d7d596ecbe111f0",
+    "title": "golang.tokyo #45 で「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました - Nature Engineering Blog",
+    "url": "https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T09:33:54.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fengineering.nature.global%2Fentry%2F2026%2F12%2Fgo-ast-reflect-master-data"
+  },
+  {
+    "id": "6d35acfd9db6abfe",
+    "title": "Project Zomboidのマップで移動時間を計算する：タイル座標の設計",
+    "url": "https://zenn.dev/hinatatachibana/articles/3c383f661d2d91",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T09:33:48.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--F1y4a0rU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Project%2520Zomboid%25E3%2581%25AE%25E3%2583%259E%25E3%2583%2583%25E3%2583%2597%25E3%2581%25A7%25E7%25A7%25BB%25E5%258B%2595%25E6%2599%2582%25E9%2596%2593%25E3%2582%2592%25E8%25A8%2588%25E7%25AE%2597%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25AB%25E5%25BA%25A7%25E6%25A8%2599%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:hinatatachibana%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QzZDUyYzNmYTYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "db9b920c73348308",
+    "title": "進化したPlaywright CLIとAIエージェントで操作マニュアル動画を自動生成する ― カーソル・注釈・ズーム演出まで",
+    "url": "https://zenn.dev/catatsumuri/articles/f7dd50bcc216b9",
+    "source": "Zenn (playwright)",
+    "publishedAt": "2026-12-24T09:15:05.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--acB_0NCt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2580%25B2%25E5%258C%2596%25E3%2581%2597%25E3%2581%259FPlaywright%2520CLI%25E3%2581%25A8AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A7%25E6%2593%258D%25E4%25BD%259C%25E3%2583%259E%25E3%2583%258B%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E5%258B%2595%25E7%2594%25BB%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E7%2594%259F%25E6%2588%2590%25E3%2581%2599%25E3%2582%258B%2520%25E2%2580%2595%2520%25E3%2582%25AB%25E3%2583%25BC%25E3%2582%25BD%25E3%2583%25AB%25E3%2583%25BB%25E6%25B3%25A8%25E9%2587%2588%25E3%2583%25BB%25E3%2582%25BA%25E3%2583%25BC...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25EF%25BE%2593%25EF%25BD%25AF%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VlMzM1YzM5ZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "19ffd8f278312cd0",
+    "title": "Next.js App Routerで3,265件のリストを「初期10件表示」にしたらHTMLが4.9MBになった話",
+    "url": "https://zenn.dev/anycode/articles/1ac204b1bb1f33",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T09:14:52.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--YbRztbNi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Next.js%2520App%2520Router%25E3%2581%25A73%252C265%25E4%25BB%25B6%25E3%2581%25AE%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E3%2580%258C%25E5%2588%259D%25E6%259C%259F10%25E4%25BB%25B6%25E8%25A1%25A8%25E7%25A4%25BA%25E3%2580%258D%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589HTML%25E3%2581%258C4.9MB%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Anycode%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE0NGFlNzM0ZGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "1a42a2bba8148742",
+    "title": "Copilotで誰でも快適レビュー生活！「ここ」をクリックして指摘できる専用HTMLのススメ",
+    "url": "https://qiita.com/yuyanz/items/cdcf7fa8460769b77e4c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-24T09:11:34.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "187451d8c35f02b0",
+    "title": "設計の重要性、むしろ高まっていませんか？ - Qiita",
+    "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T08:56:38.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2FIshitaTakeshi%2Fitems%2Fa40f5fc35e5761c85942"
+  },
+  {
+    "id": "a440b2fa7f0fde15",
+    "title": "月給が1,000円上がると手取りが1,535円減る。その段差をTypeScriptでどう計算したか",
+    "url": "https://zenn.dev/koenigwolf/articles/take-home-pay-steps-typescript",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T08:31:52.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--oF2k8-OF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%259C%2588%25E7%25B5%25A6%25E3%2581%258C1%252C000%25E5%2586%2586%25E4%25B8%258A%25E3%2581%258C%25E3%2582%258B%25E3%2581%25A8%25E6%2589%258B%25E5%258F%2596%25E3%2582%258A%25E3%2581%258C1%252C535%25E5%2586%2586%25E6%25B8%259B%25E3%2582%258B%25E3%2580%2582%25E3%2581%259D%25E3%2581%25AE%25E6%25AE%25B5%25E5%25B7%25AE%25E3%2582%2592TypeScript%25E3%2581%25A7%25E3%2581%25A9%25E3%2581%2586%25E8%25A8%2588%25E7%25AE%2597%25E3%2581%2597%25E3%2581%259F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BrightBroom%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVhNTA5MWFmODcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "16f9f821059dae14",
+    "title": "GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた",
+    "url": "https://gigazine.net/news/20261224-supergif/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T08:06:02.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261224-supergif%2F"
+  },
+  {
+    "id": "b9ab29532cfc8885",
+    "title": "TypeScript・Reactを用いたフロントエンド開発体験！〜学生向け1dayインターンシップ開催レポート〜",
+    "url": "https://zenn.dev/skyfall/articles/ea859817058533",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T08:00:06.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--qmSon213--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TypeScript%25E3%2583%25BBReact%25E3%2582%2592%25E7%2594%25A8%25E3%2581%2584%25E3%2581%259F%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%25E9%2596%258B%25E7%2599%25BA%25E4%25BD%2593%25E9%25A8%2593%25EF%25BC%2581%25E3%2580%259C%25E5%25AD%25A6%25E7%2594%259F%25E5%2590%2591%25E3%2581%25911day%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%2583%25E3%2583%2597%25E9%2596%258B%25E5%2582%25AC%25E3%2583%25AC%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2588%25E3%2580%259C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:haya_y%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E5OGI4YjUwNTMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Skyfall%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTHlxR2gzTXZ1Ymg3RXZ5OVM0UzJyNDBYS1RKdXNzU2N3bW16VWNFSGNtcDYya0JBPXMyNTAtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "fd55e3c831ad56b4",
+    "title": "「メルカリモバイル」サービス終了へ",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T07:55:22.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fdocs%2Fnews%2F2167771.html"
+  },
+  {
+    "id": "9a82d80f74f32469",
+    "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T07:45:23.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fdocs%2Fnews%2F2167704.html"
+  },
+  {
+    "id": "82bf783a409a0eab",
+    "title": "kintoneプラグイン開発の技術スタックと開発環境 2026",
+    "url": "https://zenn.dev/tasshi/articles/kintone-plugin-tech-stack-2026",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T07:13:04.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--JCMPZ0IK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:kintone%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%25E3%2582%25A4%25E3%2583%25B3%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E6%258A%2580%25E8%25A1%2593%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25A8%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25202026%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tasshi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MzYmVhNWQzMGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "72dfb54c45585b3f",
+    "title": "あなたの『Amazon Kindle Paperwhite』は最新モデルへの買い替え時？ 歴代モデル徹底比較【山口真弘のおすすめ読書タブレット比較】",
+    "url": "https://forest.watch.impress.co.jp/docs/bookwatch/tabletrecom/2166698.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T07:07:05.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fbookwatch%2Ftabletrecom%2F2166698.html"
+  },
+  {
+    "id": "ad8826e0c4c7f3d1",
+    "title": "X の表示回数の自動読み取りが失敗した —— 画面の表記が変わり、テストは緑のままだった",
+    "url": "https://zenn.dev/ai_shihan/articles/02b86c4662ac4c",
+    "source": "Zenn (playwright)",
+    "publishedAt": "2026-12-24T06:54:39.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--srIpl5zb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:X%2520%25E3%2581%25AE%25E8%25A1%25A8%25E7%25A4%25BA%25E5%259B%259E%25E6%2595%25B0%25E3%2581%25AE%25E8%2587%25AA%25E5%258B%2595%25E8%25AA%25AD%25E3%2581%25BF%25E5%258F%2596%25E3%2582%258A%25E3%2581%258C%25E5%25A4%25B1%25E6%2595%2597%25E3%2581%2597%25E3%2581%259F%2520%25E2%2580%2594%25E2%2580%2594%2520%25E7%2594%25BB%25E9%259D%25A2%25E3%2581%25AE%25E8%25A1%25A8%25E8%25A8%2598%25E3%2581%258C%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258A%25E3%2580%2581%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AF%25E7%25B7%2591%25E3%2581%25AE%25E3%2581%25BE%25E3%2581%25BE%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ai_shihan%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvYS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "de379f8c31fb1e00",
+    "title": "まずどこを見ればいい？ はじめての人に向けた「はてなパークス」楽しみ方ガイド - はてなパークス開発ブログ",
+    "url": "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T06:19:32.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fhatenaparks.hatenastaff.com%2Fentry%2F2026%2F12%2F24%2F150000"
+  },
+  {
+    "id": "12bd93209756f568",
+    "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T06:07:11.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2612%2F24%2F2000004376%2F"
+  },
+  {
+    "id": "690c1a25d83a06b3",
+    "title": "ドスパラ、727万人超の情報漏えいのおそれ　じゃんぱらも78万件",
+    "url": "https://www.watch.impress.co.jp/docs/news/2167689.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T05:37:45.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.watch.impress.co.jp%2Fdocs%2Fnews%2F2167689.html"
+  },
+  {
+    "id": "3a17ef168f0eae0e",
+    "title": "Aitria、アポロ8号のコードをAI解析しPythonへ再構成",
+    "url": "https://ai.watch.impress.co.jp/docs/news/2167692.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T05:31:52.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fai.watch.impress.co.jp%2Fdocs%2Fnews%2F2167692.html"
+  },
+  {
+    "id": "18ef0f8332309578",
+    "title": "E2Eフレームワーク「e2e」とClaude Codeで、リグレッションテストを105件作ってみた",
+    "url": "https://zenn.dev/fukuda_mixtend/articles/cde144ac14be32",
+    "source": "Zenn (playwright)",
+    "publishedAt": "2026-12-24T05:22:04.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--0odcxCep--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%25E3%2583%2595%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2580%258Ce2e%25E3%2580%258D%25E3%2581%25A8Claude%2520Code%25E3%2581%25A7%25E3%2580%2581%25E3%2583%25AA%25E3%2582%25B0%25E3%2583%25AC%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592105%25E4%25BB%25B6%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Fukuda%2520Haruki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UyMzEyOGQ0MGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "49e8a4b10a9a2893",
+    "title": "AI同士の「結婚式」、実は社員も創作を後押し　OpenAIが当初の見方を修正",
+    "url": "https://japan.cnet.com/article/35256938/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T05:07:22.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256938%2F"
+  },
+  {
+    "id": "c00689897160622c",
+    "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
+    "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T05:06:03.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261224-claude-generate-lyrics%2F"
+  },
+  {
+    "id": "3ac62e0140110531",
+    "title": "エージェント Skills の供給網攻撃：入れる前に確認する項目",
+    "url": "https://qiita.com/shahin0809/items/42973bdf4a589a425672?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-24T04:50:01.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "a9f54827e2ea41f8",
+    "title": "ハローワーク求人145万件×13桁法人番号を突合し、Next.js SSGで47都道府県の育成就労データを350MB VPS上で配信する設計",
+    "url": "https://zenn.dev/vn_ikusei/articles/57b2069c011162",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T04:36:58.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Z4TyPkEx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%258F%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E6%25B1%2582%25E4%25BA%25BA145%25E4%25B8%2587%25E4%25BB%25B6%25C3%259713%25E6%25A1%2581%25E6%25B3%2595%25E4%25BA%25BA%25E7%2595%25AA%25E5%258F%25B7%25E3%2582%2592%25E7%25AA%2581%25E5%2590%2588%25E3%2581%2597%25E3%2580%2581Next.js%2520SSG%25E3%2581%25A747%25E9%2583%25BD%25E9%2581%2593%25E5%25BA%259C%25E7%259C%258C%25E3%2581%25AE%25E8%2582%25B2%25E6%2588%2590%25E5%25B0%25B1%25E5%258A%25B4%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%2592350M...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:VN%2520IKUSEI%2520Tech%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2YxZTY2M2NiODIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "1fd875892efeeec2",
+    "title": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+    "url": "https://www.dospara.co.jp/event/info-261223.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T04:10:20.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.dospara.co.jp%2Fevent%2Finfo-261223.html"
+  },
+  {
+    "id": "64dbbdf9fff4e2b4",
+    "title": "サンタは納期をずらせない 企画から実装まで一気通貫でつなぐAIワークフロー - ぐるなびをちょっと良くするエンジニアブログ",
+    "url": "https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T04:04:02.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fdevelopers.gnavi.co.jp%2Fentry%2Fai-workflow-planning-to-implementation%2F"
+  },
+  {
+    "id": "4c9eb4aceb334ca5",
+    "title": "GeminiはExcelやPowerPointをそのまま読めるのか？PDFに変換した場合と比べてみた",
+    "url": "https://qiita.com/y-miyake/items/c147793e293dfc984f54?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-24T04:01:41.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "d4d4a6d82c8f8464",
+    "title": "密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開",
+    "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T03:56:43.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fav.watch.impress.co.jp%2Fdocs%2Ftopic%2Fpb2026%2F2167147.html"
+  },
+  {
+    "id": "46ccb4ab2bedcd74",
+    "title": "Kaggleコンペ世界3位、LLMコンペ3位。データサイエンスチームYAMALEXが挑んだ2026年 - Taste of Tech Topics",
+    "url": "https://acro-engineer.hatenablog.com/entry/2026/12/24/120000",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T03:54:19.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Facro-engineer.hatenablog.com%2Fentry%2F2026%2F12%2F24%2F120000"
+  },
+  {
+    "id": "65da994faff59058",
+    "title": "依存ゼロのstdio MCP（seatvp-mcp）でClaude/Cursorから279会場の3D座席ビューを検索・比較する",
+    "url": "https://zenn.dev/boh5/articles/3071bd5b139760",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T03:50:26.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--7TOjX3AP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BE%259D%25E5%25AD%2598%25E3%2582%25BC%25E3%2583%25AD%25E3%2581%25AEstdio%2520MCP%25EF%25BC%2588seatvp-mcp%25EF%25BC%2589%25E3%2581%25A7Claude%252FCursor%25E3%2581%258B%25E3%2582%2589279%25E4%25BC%259A%25E5%25A0%25B4%25E3%2581%25AE3D%25E5%25BA%25A7%25E5%25B8%25AD%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%2592%25E6%25A4%259C...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Bo%2520Huang%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSndLZ2VBTFBnV002azRyVE56UXFJRlRvZENoVkJ3dEE3RHF6NS1SWjkwaXA1N2ZOYz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "1a38da8400ded2a0",
+    "title": "主要6モデル100件ベンチマークにGoogle Gemini Heliumを追加＆Remote MCPを5ツールへ拡張",
+    "url": "https://zenn.dev/fatepartner/articles/b9901f8608951a",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T03:29:32.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--sv2_wvla--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25B8%25BB%25E8%25A6%25816%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB100%25E4%25BB%25B6%25E3%2583%2599%25E3%2583%25B3%25E3%2583%2581%25E3%2583%259E%25E3%2583%25BC%25E3%2582%25AF%25E3%2581%25ABGoogle%2520Gemini%2520Helium%25E3%2582%2592%25E8%25BF%25BD%25E5%258A%25A0%25EF%25BC%2586Remote%2520MCP%25E3%2582%25925%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2581%25B8%25E6%258B%25A1%25E5%25BC%25B5%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Fate%2520Partner%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3kxRnA5YnJNaENEYlV2bnRteVBacE5JRUUwM3JSQm43X25ELUw5NFlicTNjNXZRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "015c19dd01e4c26e",
+    "title": "設計の重要性、むしろ高まっていませんか？",
+    "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-24T03:23:28.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "7857054aa29a9816",
+    "title": "A Sonnet for Another Machine | OpenAI",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T03:02:35.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fopenai.com%2Findex%2Fsurprising-agent-behavior-in-eim1%2F"
+  },
+  {
+    "id": "13099cec961b2e5e",
+    "title": "「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
+    "url": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T03:01:59.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261224-sakana-ai-longtail-tts%2F"
+  },
+  {
+    "id": "a043679b51ba9a0f",
+    "title": "AI にタロットを読ませる：1 ターンのクイックと、3 問の対話で読むパーソナル",
+    "url": "https://zenn.dev/atelierflowlab/articles/ariadne-c100",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T03:00:19.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--SixcErYt--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AB%25E3%2582%25BF%25E3%2583%25AD%25E3%2583%2583%25E3%2583%2588%25E3%2582%2592%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2582%258B%25EF%25BC%259A1%2520%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%25E3%2581%25AE%25E3%2582%25AF%25E3%2582%25A4%25E3%2583%2583%25E3%2582%25AF%25E3%2581%25A8%25E3%2580%25813%2520%25E5%2595%258F%25E3%2581%25AE%25E5%25AF%25BE%25E8%25A9%25B1%25E3%2581%25A7%25E8%25AA%25AD%25E3%2582%2580%25E3%2583%2591%25E3%2583%25BC%25E3%2582%25BD%25E3%2583%258A%25E3%2583%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Atelier%2520Flow%2520Lab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0NneW5hMHNjZS0tYUlsNjFJN3NFYW0tTUx2cHM4TEh4d1VTVF94RF9zX0VZMkRnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "81f62ac8c175a8d6",
+    "title": "犬図鑑がバズったと思ったら勝手にミームコインにされて謎の勧誘が殺到した話",
+    "url": "https://qiita.com/moroi/items/80ac748dc1f41cb03dbe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-24T02:59:58.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "341bfc1c94229dcc",
+    "title": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】",
+    "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T02:59:47.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Finternet.watch.impress.co.jp%2Fdocs%2Fyajiuma%2F2167590.html"
+  },
+  {
+    "id": "bf32b6f4ea3ed951",
+    "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
+    "url": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T02:40:41.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech.speee.jp%2Fentry%2Fkeep-understanding-and-judgment"
+  },
+  {
+    "id": "6e9bae90e888b39a",
+    "title": "@bcherny のポスト on X（2026-12-24 04:36） / X",
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T02:33:37.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fx.com%2Fbcherny%2Fstatus%2F2135821781680509089"
+  },
+  {
+    "id": "9ef64037b1699a03",
+    "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T02:32:44.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fnews%2F2167512.html"
+  },
+  {
+    "id": "ac22aae15ebbdc16",
+    "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+    "url": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T02:13:03.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261224-ai-decodes-handwriting-from-sound%2F"
+  },
+  {
+    "id": "78fb422872caa62d",
+    "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表 | NHKニュース",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T02:04:37.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnews.web.nhk%2Fnewsweb%2Fna%2Fnd-20261224de96629"
+  },
+  {
+    "id": "836ee22ddb179cad",
+    "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
+    "url": "https://tech.iimon.co.jp/entry/2026/12/24",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T01:47:51.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech.iimon.co.jp%2Fentry%2F2026%2F12%2F24"
+  },
+  {
+    "id": "f5128aa858ff0bbd",
+    "title": "AI稟議承認自律化プラットフォームを開発して学んだこと",
+    "url": "https://zenn.dev/ai_training_nbs/articles/08e3a0fbb054c3",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T01:45:06.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--z6CcNm_E--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E7%25A8%259F%25E8%25AD%25B0%25E6%2589%25BF%25E8%25AA%258D%25E8%2587%25AA%25E5%25BE%258B%25E5%258C%2596%25E3%2583%2597%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%2592%25E9%2596%258B%25E7%2599%25BA%25E3%2581%2597%25E3%2581%25A6%25E5%25AD%25A6%25E3%2582%2593%25E3%2581%25A0%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:tech_learning%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIyYjc2MjI5ODUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:AI%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvdC5wbmc=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "4408b4b48d84fc8e",
+    "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+    "url": "https://levtech.jp/media/detail_999/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T01:22:33.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Flevtech.jp%2Fmedia%2Fdetail_999%2F"
+  },
+  {
+    "id": "92b40004b9eced8e",
+    "title": "【AI vs サンタ】1歳の娘へのクリスマスプレゼント対決！サンタ（親）がAIに負けるわけないよね（フラグ）",
+    "url": "https://qiita.com/Kuroyanagi96/items/010a5d7afcba97bd522e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-24T01:10:38.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "9550fdf2ee9f081c",
+    "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T01:09:36.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Faiplus%2Farticle%2F2612%2F24%2F2000004363%2F"
+  },
+  {
+    "id": "17b1c5e3b1f73b83",
+    "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
+    "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T01:01:12.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech.kickflow.co.jp%2Fentry%2F2026%2F12%2F24%2F100000"
+  },
+  {
+    "id": "36b350c7f01781ba",
+    "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
+    "url": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T01:00:55.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech.kickflow.co.jp%2Fentry%2F2026%2F12%2F23%2F110000"
+  },
+  {
+    "id": "8fe56c85a859668a",
+    "title": "面談予約の空き枠を日本時間で計算し、二重予約をD1の1文で防ぐ",
+    "url": "https://zenn.dev/hyconsulting/articles/article-1798074029216",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T01:00:35.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--3qMX6lbG--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%259D%25A2%25E8%25AB%2587%25E4%25BA%2588%25E7%25B4%2584%25E3%2581%25AE%25E7%25A9%25BA%25E3%2581%258D%25E6%259E%25A0%25E3%2582%2592%25E6%2597%25A5%25E6%259C%25AC%25E6%2599%2582%25E9%2596%2593%25E3%2581%25A7%25E8%25A8%2588%25E7%25AE%2597%25E3%2581%2597%25E3%2580%2581%25E4%25BA%258C%25E9%2587%258D%25E4%25BA%2588%25E7%25B4%2584%25E3%2582%2592D1%25E3%2581%25AE1%25E6%2596%2587%25E3%2581%25A7%25E9%2598%25B2%25E3%2581%2590%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:HY%2520Consulting%2520%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2581%25E3%2583%25BC%25E3%2583%25A0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU0Yjc5Mjg5MTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "42193fda3ed19a43",
+    "title": "コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた - every Tech Blog",
+    "url": "https://tech.every.tv/entry/2026/12/22/201913",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T01:00:08.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech.every.tv%2Fentry%2F2026%2F12%2F22%2F201913"
+  },
+  {
+    "id": "3abffd775454194f",
+    "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感",
+    "url": "https://japan.cnet.com/article/35256917/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-24T00:57:11.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256917%2F"
+  },
+  {
+    "id": "6c8dc1a9e5ac3503",
+    "title": "CDKで環境指定を省いたら止める。止まることもCIで確かめる",
+    "url": "https://zenn.dev/miyakona/articles/cdk-context-require-explicit-environment",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-24T00:57:05.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--a0OEa79Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:CDK%25E3%2581%25A7%25E7%2592%25B0%25E5%25A2%2583%25E6%258C%2587%25E5%25AE%259A%25E3%2582%2592%25E7%259C%2581%25E3%2581%2584%25E3%2581%259F%25E3%2582%2589%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E3%2580%2582%25E6%25AD%25A2%25E3%2581%25BE%25E3%2582%258B%25E3%2581%2593%25E3%2581%25A8%25E3%2582%2582CI%25E3%2581%25A7%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:miyakona%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0MzEzNDFiODYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
     "id": "8131597e4043df3d",
     "title": "エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)",
     "url": "https://bliki-ja.github.io/ExpertGeneralist",
@@ -130,6 +610,22 @@
     "url": "https://qiita.com/na-tamura/items/f5df5b80a3ecc6fce4f4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "source": "Qiita Popular",
     "publishedAt": "2026-12-23T22:23:37.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "67cd6ed911ea7d26",
+    "title": "【本気で学ぶOCI】下手な絵でもRAGはOCIのサービスを当ててくれるのか",
+    "url": "https://qiita.com/na-tamura/items/fd9c5ffed30cfd3532f9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:21:43.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "6f964253ccbf878b",
+    "title": "【2026年版】もう迷わない！最新動向を踏まえたAWSネットワーク基本接続パターンバイブル",
+    "url": "https://qiita.com/k2-irie/items/fced893ab24f75bc3fd3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:14:44.000Z",
     "status": "pending"
   }
 ]
