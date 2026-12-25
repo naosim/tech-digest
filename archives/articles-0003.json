@@ -1,14 +1,5 @@
 [
   {
-    "id": "5cb06c4c1cbd0481",
-    "title": "E2EのPage ObjectをAIエージェントと人がシェルから叩けるCLIにした",
-    "url": "https://zenn.dev/skillnote/articles/fukuli-page-object-cli",
-    "source": "Zenn (playwright)",
-    "publishedAt": "2026-12-03T15:00:38.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--S2jTlirv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%25E3%2581%25AEPage%2520Object%25E3%2582%2592AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A8%25E4%25BA%25BA%25E3%2581%258C%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25AB%25E3%2581%258B%25E3%2582%2589%25E5%258F%25A9%25E3%2581%2591%25E3%2582%258BCLI%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yuden%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk4ZTU3MWIzMWYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Skillnote%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY3Y2RkMjkyZTcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "765cef7d157118c4",
     "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
     "url": "https://togetter.com/li/2778225",
@@ -10734,5 +10725,19 @@
     "publishedAt": "2026-11-21T09:09:54.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.mcdonalds.co.jp%2Fcompany%2Finfo%2F261120a%2F"
+  },
+  {
+    "id": "1a98175d99bad8fc",
+    "title": "GitHub - fkubota/understand-mode: Claude Code の出力・PR・コードを、付箋のホワイトボードで寄り道しながら理解する /understand スキル",
+    "url": "https://github.com/fkubota/understand-mode",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T09:00:34.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.com%2Ffkubota%2Funderstand-mode",
+    "category": "TUTORIAL",
+    "summary": "# 開発者向け： Claude Code の直訳調を避けた自然な日本語解説\n\nこの記事は、開発者が Claude Code を使ってコードやデータを理解する具体的な手順と仕組みを解説しています。主な課題は、複雑なコードやデータ処理を理解しやすく、誤解を防ぐことです。\n\n## 結論\n本記事は、Claude Code を利用して付箋（メモ）を作成し、メインの会話に返すことで、直訳調を避けた自然な日本語での理解を推奨しています。これにより、専門用語は短く説明され、実践的な手順が明確に伝達されています。\n\n## 方法\n課題を解決する手順は以下の通りです。\nまず、コードやデータの付箋を作成し、主会話との連携を図ります。\n1. **直訳調を避ける**: 「理解を終える」などの指示に従って、メインの会話から本筋の付箋を返します。\n2. **設定**: 環境変数やモードの設定を行います（例：`UNDERSTAND_TIMEOUT_SEC=600`）。\n3. **実行**: `claude -p --resume` を使って、モデルのセッションを維持します。\n4. **確認**: グラフの値やデータを確認し、適切な動作を確認します。\n\n## 本文に情報がない項目は推測せず「本文に記載なし」としてください\n本文には、インストール方法やファイルパスなどが詳細ですが、必要な情報は記載されています。また、開発者向けへの追加情報は別途説明されています。\n\n要約の視点では、解決する課題は複雑なコードやデータを理解しやすく、誤解を防ぐことです。手順は付箋を作成し、メインの会話との連携を重視し、設定と確認を適切に行うことで、効果的な運用が可能です。",
+    "imageUrls": [
+      "https://github.com/fkubota/understand-mode/raw/main/docs/media/demo.gif"
+    ]
   }
 ]

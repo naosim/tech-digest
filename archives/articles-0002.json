@@ -1,19 +1,5 @@
 [
   {
-    "id": "1a98175d99bad8fc",
-    "title": "GitHub - fkubota/understand-mode: Claude Code の出力・PR・コードを、付箋のホワイトボードで寄り道しながら理解する /understand スキル",
-    "url": "https://github.com/fkubota/understand-mode",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T09:00:34.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.com%2Ffkubota%2Funderstand-mode",
-    "category": "TUTORIAL",
-    "summary": "# 開発者向け： Claude Code の直訳調を避けた自然な日本語解説\n\nこの記事は、開発者が Claude Code を使ってコードやデータを理解する具体的な手順と仕組みを解説しています。主な課題は、複雑なコードやデータ処理を理解しやすく、誤解を防ぐことです。\n\n## 結論\n本記事は、Claude Code を利用して付箋（メモ）を作成し、メインの会話に返すことで、直訳調を避けた自然な日本語での理解を推奨しています。これにより、専門用語は短く説明され、実践的な手順が明確に伝達されています。\n\n## 方法\n課題を解決する手順は以下の通りです。\nまず、コードやデータの付箋を作成し、主会話との連携を図ります。\n1. **直訳調を避ける**: 「理解を終える」などの指示に従って、メインの会話から本筋の付箋を返します。\n2. **設定**: 環境変数やモードの設定を行います（例：`UNDERSTAND_TIMEOUT_SEC=600`）。\n3. **実行**: `claude -p --resume` を使って、モデルのセッションを維持します。\n4. **確認**: グラフの値やデータを確認し、適切な動作を確認します。\n\n## 本文に情報がない項目は推測せず「本文に記載なし」としてください\n本文には、インストール方法やファイルパスなどが詳細ですが、必要な情報は記載されています。また、開発者向けへの追加情報は別途説明されています。\n\n要約の視点では、解決する課題は複雑なコードやデータを理解しやすく、誤解を防ぐことです。手順は付箋を作成し、メインの会話との連携を重視し、設定と確認を適切に行うことで、効果的な運用が可能です。",
-    "imageUrls": [
-      "https://github.com/fkubota/understand-mode/raw/main/docs/media/demo.gif"
-    ]
-  },
-  {
     "id": "9737f58d19f52818",
     "title": "CSSアニメーションが楽しい「くじ引きカード」と、実装の工夫・WebKitでのハマりどころ",
     "url": "https://zenn.dev/rinosakinoko/articles/d380a9b84164bb",
@@ -14205,5 +14191,14 @@
     "source": "Qiita Popular",
     "publishedAt": "2026-11-10T14:00:46.000Z",
     "status": "completed"
+  },
+  {
+    "id": "1d36eac9f0633714",
+    "title": "サーバーゼロで同期・共有できるDB「anoDB」を作った：Nostrの基礎から図解で全部説明する",
+    "url": "https://zenn.dev/arupaka_sho/articles/anodb_local_first_db_over_nostr",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-10T13:59:24.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Kms3NWzi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2582%25BC%25E3%2583%25AD%25E3%2581%25A7%25E5%2590%258C%25E6%259C%259F%25E3%2583%25BB%25E5%2585%25B1%25E6%259C%2589%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258BDB%25E3%2580%258CanoDB%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%259ANostr%25E3%2581%25AE%25E5%259F%25BA%25E7%25A4%258E%25E3%2581%258B%25E3%2582%2589%25E5%259B%25B3%25E8%25A7%25A3%25E3%2581%25A7%25E5%2585%25A8%25E9%2583%25A8%25E8%25AA%25AC%25E6%2598%258E%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:shoga%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdiZjdhYjg0Y2IuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]

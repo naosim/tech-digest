@@ -1,14 +1,5 @@
 [
   {
-    "id": "bef57c05c2cc78f9",
-    "title": "openapi-typescript / openapi-fetch を Orval + 自作クライアントへリプレイスした話",
-    "url": "https://zenn.dev/necocat/articles/8ff3f65501215a",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-15T00:00:31.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--9PIvSW9l--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:openapi-typescript%2520%252F%2520openapi-fetch%2520%25E3%2582%2592%2520Orval%2520%252B%2520%25E8%2587%25AA%25E4%25BD%259C%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25B8%25E3%2583%25AA%25E3%2583%2597%25E3%2583%25AC...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:tkhs%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjZTMxM2U5NjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "32914bea3dbd55d9",
     "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
     "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -8719,5 +8710,14 @@
     "source": "Qiita Popular",
     "publishedAt": "2026-12-03T15:02:43.000Z",
     "status": "pending"
+  },
+  {
+    "id": "5cb06c4c1cbd0481",
+    "title": "E2EのPage ObjectをAIエージェントと人がシェルから叩けるCLIにした",
+    "url": "https://zenn.dev/skillnote/articles/fukuli-page-object-cli",
+    "source": "Zenn (playwright)",
+    "publishedAt": "2026-12-03T15:00:38.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--S2jTlirv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%25E3%2581%25AEPage%2520Object%25E3%2582%2592AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A8%25E4%25BA%25BA%25E3%2581%258C%25E3%2582%25B7%25E3%2582%25A7%25E3%2583%25AB%25E3%2581%258B%25E3%2582%2589%25E5%258F%25A9%25E3%2581%2591%25E3%2582%258BCLI%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yuden%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk4ZTU3MWIzMWYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Skillnote%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY3Y2RkMjkyZTcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]
