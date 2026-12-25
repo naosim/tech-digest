@@ -1,5 +1,79 @@
 [
   {
+    "id": "6f964253ccbf878b",
+    "title": "【2026年版】もう迷わない！最新動向を踏まえたAWSネットワーク基本接続パターンバイブル",
+    "url": "https://qiita.com/k2-irie/items/fced893ab24f75bc3fd3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:14:44.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "45ef0a299200135f",
+    "title": "【Bedrock Smart Routing】「推論コスト最大50%削減」を Claude Code の実ログで検算したら、雑に振り分けると逆に8%高くなった",
+    "url": "https://qiita.com/kosuke_miyamoto/items/ac88b4a4ff169444674f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:10:28.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "6b1585a545e1353d",
+    "title": "Vercelのタイムアウト対策：Trigger.dev vs Inngest vs Upstash QStash 2026料金＆落とし穴比較",
+    "url": "https://zenn.dev/tooldex/articles/ff6d1b1c686ce7",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-23T22:08:48.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--wfIC185Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Vercel%25E3%2581%25AE%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25A0%25E3%2582%25A2%25E3%2582%25A6%25E3%2583%2588%25E5%25AF%25BE%25E7%25AD%2596%25EF%25BC%259ATrigger.dev%2520vs%2520Inngest%2520vs%2520Upstash%2520QStash%2520...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ToolDEX%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRkOGZkODAzYzEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "0b123f7bfef68b88",
+    "title": "CS業務におけるセキュアなAI環境基盤の構築にチャレンジしてみた件",
+    "url": "https://qiita.com/kumamon3150/items/eabc705ff74be29bbde8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:07:58.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "a8db12f5dfae0ef6",
+    "title": "Claude Codeに設計書を渡すだけでは足りなかった 〜実装・レビュー・テストで気づいたAIへの伝え方〜",
+    "url": "https://qiita.com/hotaru_sinrei/items/aac8be1421a1a7bbfdf8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:07:50.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "746280c0c08dc468",
+    "title": "異なるマルチキャストIPなのにMACアドレスが同じ？ CMLでスイッチの転送を確認してみた",
+    "url": "https://qiita.com/dahina_cisco/items/33518d951c828d2eb011?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:07:47.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "7afdf75732cb9d18",
+    "title": "アプリがカクカク重い原因は「すりガラス」だった！スマホをサクサク軽くした工夫",
+    "url": "https://qiita.com/raphael-kawabata/items/1899cf9e81ca52756b19?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:07:45.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "02f89f9b42b9350e",
+    "title": "源泉徴収の税額表と社会保険料率を、年度ごとの表として TypeScript に持つ",
+    "url": "https://zenn.dev/joinclass/articles/solodeck-tax-rate-tables-by-year",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-23T22:05:33.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--L-2V-G6x--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25BA%2590%25E6%25B3%2589%25E5%25BE%25B4%25E5%258F%258E%25E3%2581%25AE%25E7%25A8%258E%25E9%25A1%258D%25E8%25A1%25A8%25E3%2581%25A8%25E7%25A4%25BE%25E4%25BC%259A%25E4%25BF%259D%25E9%2599%25BA%25E6%2596%2599%25E7%258E%2587%25E3%2582%2592%25E3%2580%2581%25E5%25B9%25B4%25E5%25BA%25A6%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AE%25E8%25A1%25A8%25E3%2581%25A8%25E3%2581%2597%25E3%2581%25A6%2520TypeScript%2520%25E3%2581%25AB%25E6%258C%2581%25E3%2581%25A4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:JOINCLASS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhOWUwY2FiYmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "3abeeac573128441",
+    "title": "Kubestronautへの道のり～5つの資格で広がったKubernetesの視野",
+    "url": "https://qiita.com/dsol_rin/items/58e7d21a5edee33bc8ee?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:04:44.000Z",
+    "status": "pending"
+  },
+  {
     "id": "28cd760f09d191a4",
     "title": "ネットワークエンジニアの皆さん、自分のPCからAIにラボ機器を触らせてみませんか？",
     "url": "https://qiita.com/eiuemura/items/ddc3a353a322afc380f7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",

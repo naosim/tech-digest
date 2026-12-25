@@ -1,5 +1,19 @@
 [
   {
+    "id": "e705b3fad75e59c0",
+    "title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+    "url": "https://jvn.jp/jp/JVN42431444/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-25T03:00:00.000Z"
+  },
+  {
+    "id": "c295675f4eeb5ab7",
+    "title": "Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
+    "url": "https://jvn.jp/vu/JVNVU92356658/",
+    "source": "JVN 新着・更新情報",
+    "publishedAt": "2026-12-25T01:00:00.000Z"
+  },
+  {
     "id": "aa70233b3628ac52",
     "title": "スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
     "url": "https://jvn.jp/jp/JVN57662308/",
@@ -3484,12 +3498,5 @@
     "url": "https://www.ipa.go.jp/archive/security/security-alert/2019/alert20190910.html",
     "source": "IPA 重要なセキュリティ情報",
     "publishedAt": "2019-09-09T15:00:00.000Z"
-  },
-  {
-    "id": "96b5a124f19b5281",
-    "title": "Apache Struts2 の脆弱性対策情報一覧",
-    "url": "https://www.ipa.go.jp/security/vuln/oss/struts2_list.html",
-    "source": "IPA 重要なセキュリティ情報",
-    "publishedAt": "2018-08-17T15:00:00.000Z"
   }
 ]
