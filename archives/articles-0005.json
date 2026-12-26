@@ -1,29 +1,5 @@
 [
   {
-    "id": "746280c0c08dc468",
-    "title": "異なるマルチキャストIPなのにMACアドレスが同じ？ CMLでスイッチの転送を確認してみた",
-    "url": "https://qiita.com/dahina_cisco/items/33518d951c828d2eb011?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-23T22:07:47.000Z",
-    "status": "pending"
-  },
-  {
-    "id": "7afdf75732cb9d18",
-    "title": "アプリがカクカク重い原因は「すりガラス」だった！スマホをサクサク軽くした工夫",
-    "url": "https://qiita.com/raphael-kawabata/items/1899cf9e81ca52756b19?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-23T22:07:45.000Z",
-    "status": "pending"
-  },
-  {
-    "id": "a92646aabe140d3a",
-    "title": "ロブロックスでゲーム開発に触れてみた",
-    "url": "https://qiita.com/ryo-ka-notti/items/40d5ca4a52e985ea4fa2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-23T22:06:48.000Z",
-    "status": "pending"
-  },
-  {
     "id": "02f89f9b42b9350e",
     "title": "源泉徴収の税額表と社会保険料率を、年度ごとの表として TypeScript に持つ",
     "url": "https://zenn.dev/joinclass/articles/solodeck-tax-rate-tables-by-year",
@@ -31,6 +7,22 @@
     "publishedAt": "2026-12-23T22:05:33.000Z",
     "status": "pending",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--L-2V-G6x--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25BA%2590%25E6%25B3%2589%25E5%25BE%25B4%25E5%258F%258E%25E3%2581%25AE%25E7%25A8%258E%25E9%25A1%258D%25E8%25A1%25A8%25E3%2581%25A8%25E7%25A4%25BE%25E4%25BC%259A%25E4%25BF%259D%25E9%2599%25BA%25E6%2596%2599%25E7%258E%2587%25E3%2582%2592%25E3%2580%2581%25E5%25B9%25B4%25E5%25BA%25A6%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AE%25E8%25A1%25A8%25E3%2581%25A8%25E3%2581%2597%25E3%2581%25A6%2520TypeScript%2520%25E3%2581%25AB%25E6%258C%2581%25E3%2581%25A4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:JOINCLASS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhOWUwY2FiYmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "0058d6a5df44fae8",
+    "title": "AIに「可」の成績をつけられた自社HPを「優」にした話",
+    "url": "https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:05:25.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "999b39179671a370",
+    "title": "基本設計書の作成で手戻りを減らすために意識している3つのこと",
+    "url": "https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:05:20.000Z",
+    "status": "pending"
   },
   {
     "id": "3abeeac573128441",
@@ -420,6 +412,15 @@
     "publishedAt": "2026-12-23T08:31:22.000Z",
     "status": "pending",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--ybw961Gu--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2594%25BB%25E9%259D%25A2%25E6%2593%258D%25E4%25BD%259C%25E4%25BB%2598%25E3%2581%258D%25E3%2581%25AE%25E6%2589%258B%25E9%25A0%2586%25E6%259B%25B8%25E3%2581%25A5%25E3%2581%258F%25E3%2582%258A%25E3%2581%25AF%25E3%2582%2582%25E3%2581%2586AI%2520Agent%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%2589%25E3%2582%258C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Kazuma%2520Yoshimoto%2520%257C...%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q1ZjRhYzE4MTIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:NTT%2520DATA%2520TECH%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhhNjYzOTM4ZWIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "5919dc038520b824",
+    "title": "OpenAI、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 ——Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 | gihyo.jp",
+    "url": "https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-23T08:26:24.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgihyo.jp%2Farticle%2F2026%2F12%2Fgpt-ada-with-openai-voyager"
   },
   {
     "id": "6b16d202950b5107",
