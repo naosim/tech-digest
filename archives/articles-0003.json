@@ -1,14 +1,5 @@
 [
   {
-    "id": "a3bcc129c39f7531",
-    "title": "型アサーション式 現実逃避の仕方",
-    "url": "https://zenn.dev/risk/articles/e0fea2d0102362",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-03T14:47:25.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--LMsbg2Ot--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%259E%258B%25E3%2582%25A2%25E3%2582%25B5%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E5%25BC%258F%2520%25E7%258F%25BE%25E5%25AE%259F%25E9%2580%2583%25E9%2581%25BF%25E3%2581%25AE%25E4%25BB%2595%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%258A%25E3%2581%2599%25E3%2581%258F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3VyMXB4aHVmSWFHUHppWVdmSW5BYkhrRnAyRHd1azJoelhnLVp1VVRpalEtSjJVX0E9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "5135e15c9ceb4d5e",
     "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
     "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
@@ -10746,6 +10737,23 @@
       "https://static.zenn.studio/user-upload/06868f3d98d5-20261121.gif",
       "https://static.zenn.studio/user-upload/cf948866ad76-20261121.gif",
       "https://static.zenn.studio/user-upload/70dc5b92ce62-20261121.jpg"
+    ]
+  },
+  {
+    "id": "d16c2c09452ea332",
+    "title": "形式検証を活用した脆弱性診断LLMのプロトタイプをEthereum Foundationに納品｜Nyx Foundation",
+    "url": "https://note.com/nyxfoundation/n/n782d4fb32344",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T07:28:49.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnote.com%2Fnyxfoundation%2Fn%2Fn782d4fb32344",
+    "category": "RELEASE",
+    "summary": "Nyx Foundation は、Ethereum Foundation の Security Grant を基に LLM を活用した脆弱性診断ツール SPECA を開発し、プロトタイプを納品しました。このツールは、ソフトウェアのセキュリティプロパティを定義する仕様書に基づき、コード調査を通じて診断を行います。SPECA は仕様の読み取りと実装箇所の特定を段階に分け、認証チェックや関数の入口、外部入力などの情報を記録します。これにより、仕様とコードの対応付けが可能になります。\n\nSPECA の主な機能は、仕様書から抽出された条件を形式化し、診断項目に優先順位を付けることで、重大な性質の検証を行います。特に、Gasper や EthTotal のように、論理証明支援系 Lean を活用した定理証明を適用することで、実装上の欠陥の特定が可能です。例えば、自己送金の処理における残高の不一致や、更新前の値と最終的な値の違いを正確に記述します。\n\nSPECA は、既知脆弱性 DB の知識を LLM に渡し、具体的な診断項目を作成しました。これにより、コードのどの値をどう調べるかが明確化され、開発者向けに自然でわかりやすい日本語で説明できます。最終的に、条件を守る仕組みをコード上で特定し、実装の検証を行う段階まで進め、信頼できる結果を得ます。\n\n本文には、SPECA の機能や Lean を使った定理証明の具体例、および LLM を活用した診断項目の構築方法が記載されています。ただし、特定のバージョンや追加機能の詳細は、本文に記載されていません。この記事では、開発者向けに直訳調を避けた自然な日本語で要約しました。",
+    "imageUrls": [
+      "https://assets.st-note.com/img/1794558718-5hV9BmRnGsQi2U1Z0p7IwCLP.png?width=1200",
+      "https://assets.st-note.com/img/1794558922-pdl1zPRBjgwtarFVoyNvC2nG.png?width=1200",
+      "https://assets.st-note.com/img/1794558767-XmvasfAGnQ8CJOD42VPrMb3K.png?width=1200",
+      "https://assets.st-note.com/img/1794558972-WS32INmvO9s6VTdC1UnQ54eH.png?width=1200"
     ]
   }
 ]

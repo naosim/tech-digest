@@ -1,13 +1,5 @@
 [
   {
-    "id": "0058d6a5df44fae8",
-    "title": "AIに「可」の成績をつけられた自社HPを「優」にした話",
-    "url": "https://qiita.com/yume0112/items/1e7d5f04ae5a13228a71?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "source": "Qiita Popular",
-    "publishedAt": "2026-12-23T22:05:25.000Z",
-    "status": "pending"
-  },
-  {
     "id": "999b39179671a370",
     "title": "基本設計書の作成で手戻りを減らすために意識している3つのこと",
     "url": "https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -8749,5 +8741,14 @@
     "source": "Qiita Popular",
     "publishedAt": "2026-12-14T23:25:18.000Z",
     "status": "pending"
+  },
+  {
+    "id": "50185ecfefe5525c",
+    "title": "Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る",
+    "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-14T23:05:50.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--_jgDhEno--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Playwright%2520%25E3%2581%25A7%25E6%2593%258D%25E4%25BD%259C%25E3%2583%259E%25E3%2583%258B%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E7%2594%259F%25E6%2588%2590%25E3%2581%2599%25E3%2582%258B%2520%25282%252F3%2529%2520%25E2%2580%2594%2520%25E5%25AE%259F%25E8%25A3%2585%25E7%25B7%25A8%25EF%25BC%259A1%2520%25E3%2581%25A4%25E3%2581%25AE%25E5%2586%2585%25E5%25AE%25B9%25E5%25AE%259A%25E7%25BE%25A9%25E3%2581%258B%25E3%2582%2589%25E3%2583%2598%25E3%2583%25AB%25E3%2583%2597%25E3%2583%25BBMark...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BF%25E3%2582%25AB%25E3%2582%25B7%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNFVrcjBsNS12cTB1VFlTZnFvdUt6QklsaGNTM2o5cmtCT1VWMjM9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]
