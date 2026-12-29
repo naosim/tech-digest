@@ -1,5 +1,240 @@
 [
   {
+    "id": "f44a68b59141bbba",
+    "title": "AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件",
+    "url": "https://qiita.com/_YukiOgawa/items/2aa1a71b62d465315521?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T11:17:48.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "efaba80c13d51321",
+    "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+    "url": "https://gigazine.net/news/20261228-canva-ai-report/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T11:17:32.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261228-canva-ai-report%2F"
+  },
+  {
+    "id": "2649afe554203835",
+    "title": "「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
+    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T11:04:37.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2612%2F28%2F2000004469%2F"
+  },
+  {
+    "id": "0f11b69d23996aeb",
+    "title": "Shopify アプリの Liquid を Vitest でテストする：liquidjs と本物の差を埋める",
+    "url": "https://zenn.dev/kina006097/articles/test-shopify-liquid-with-liquidjs",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-28T10:54:47.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--cL9rXHQr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Shopify%2520%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AE%2520Liquid%2520%25E3%2582%2592%2520Vitest%2520%25E3%2581%25A7%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259Aliquidjs%2520%25E3%2581%25A8%25E6%259C%25AC%25E7%2589%25A9%25E3%2581%25AE%25E5%25B7%25AE%25E3%2582%2592%25E5%259F%258B%25E3%2582%2581%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kina006097%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcxMTU5YzU4NWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "16bf4731f8cab717",
+    "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog",
+    "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T10:29:56.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fproduct.st.inc%2Fentry%2Faka-vulnerability-ai-agent"
+  },
+  {
+    "id": "ae722137488f5973",
+    "title": "ブラウザだけで画像の EXIF / XMP / C2PA を Canvas を使わずに無劣化削除する",
+    "url": "https://zenn.dev/han_tools/articles/dfb351a373997f",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-28T10:28:33.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--DPXVWRYO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E7%2594%25BB%25E5%2583%258F%25E3%2581%25AE%2520EXIF%2520%252F%2520XMP%2520%252F%2520C2PA%2520%25E3%2582%2592%2520Canvas%2520%25E3%2582%2592%25E4%25BD%25BF%25E3%2582%258F%25E3%2581%259A%25E3%2581%25AB%25E7%2584%25A1%25E5%258A%25A3%25E5%258C%2596%25E5%2589%258A%25E9%2599%25A4%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Han%2520-%2520web%2520tools%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IxZGE2YTQyNWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "28273937a8d8f09c",
+    "title": "Laravel Sail × Playwright CLI でAIエージェントにブラウザーを操作させる【実践編】",
+    "url": "https://zenn.dev/catatsumuri/articles/9bc68eda166e4d",
+    "source": "Zenn (playwright)",
+    "publishedAt": "2026-12-28T10:26:56.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--OHmBmJkp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Laravel%2520Sail%2520%25C3%2597%2520Playwright%2520CLI%2520%25E3%2581%25A7AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2583%25BC%25E3%2582%2592%25E6%2593%258D%25E4%25BD%259C%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2580%2590%25E5%25AE%259F%25E8%25B7%25B5%25E7%25B7%25A8%25E3%2580%2591%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25EF%25BE%2593%25EF%25BD%25AF%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VlMzM1YzM5ZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "e431ad5726474707",
+    "title": "IMEの状態を確認するのに画面右下を見る必要なし！　地味に便利な「IMEステータス」／マウスポインターの近くにIMEの状態を示すインジケーターを表示【レビュー】",
+    "url": "https://forest.watch.impress.co.jp/docs/review/2167852.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T10:26:06.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Freview%2F2167852.html"
+  },
+  {
+    "id": "e0ee9fa6d0af616d",
+    "title": "「This Worker does not exist yet, so secrets cannot be set in advance with `cf workers secrets update」の解決方法",
+    "url": "https://qiita.com/keikeigo/items/71dbd0cf21c521103522?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T10:24:45.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "7e2d3a7007a582e3",
+    "title": "ローマ教皇レオ14世がクリスマスにAIリスクを警告、「人間の生命を経済的利益や権力追求に従属させる傾向」を批判",
+    "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T10:16:11.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261228-pope-leo-warns-ai-risks-christmas%2F"
+  },
+  {
+    "id": "c1f3e8eab37c7cdc",
+    "title": "Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計",
+    "url": "https://zenn.dev/ai_mv_generator/articles/claude-opus-5-5-cache-routing-zenn-zenn",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-28T10:13:43.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--aojTNF9q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Opus%25205.5%2520API%2520%25E9%2595%25B7%25E6%2596%2587%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E6%2590%258D%25E7%259B%258A%25E5%2588%2586%25E5%25B2%2590%25E3%2581%25A8%25E5%25AE%2589%25E5%25AE%259A%25E9%2581%258B%25E7%2594%25A8%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Bizmuse%2520AI%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc4MTdhNDBhM2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "ec070fc8855936a3",
+    "title": "小学生が書く、小学生でも分かる【GC】",
+    "url": "https://qiita.com/tukinyanJP/items/ba5f0ce8ade83b7754b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T10:12:04.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "d38c29f80f351c0b",
+    "title": "編集プロジェクト紛失後のMP4/MOVから焼き付き字幕・透かしを消す設計（File.slice判定・FFmpeg・時系列AI）",
+    "url": "https://zenn.dev/edittextimage/articles/f8c29e4fcbee90",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-28T09:55:25.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Emp7v8T---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25B7%25A8%25E9%259B%2586%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B8%25E3%2582%25A7%25E3%2582%25AF%25E3%2583%2588%25E7%25B4%259B%25E5%25A4%25B1%25E5%25BE%258C%25E3%2581%25AEMP4%252FMOV%25E3%2581%258B%25E3%2582%2589%25E7%2584%25BC%25E3%2581%258D%25E4%25BB%2598%25E3%2581%258D%25E5%25AD%2597%25E5%25B9%2595%25E3%2583%25BB%25E9%2580%258F%25E3%2581%258B%25E3%2581%2597%25E3%2582%2592%25E6%25B6%2588%25E3%2581%2599%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%2588File.slice%25E5%2588%25A4%25E5%25AE%259A%25E3%2583%25BBFFmpeg%25E3%2583%25BB...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:EditTextImage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS3JQdWpmQkFCbklHaS05b0lmZHFjUVhFWmZITmhlRTVwRm5WWWdhNEQ4Nlc3SVpYRT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "f5b24c21cce2f195",
+    "title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
+    "url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T09:27:11.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fnews%2F2168356.html"
+  },
+  {
+    "id": "01598598006562c6",
+    "title": "【React Router】useNavigateでボタンを押したときにページ遷移する方法",
+    "url": "https://qiita.com/hiroshi_buildup/items/a480660fa88928ff5651?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T09:07:14.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "86878488db9df319",
+    "title": "LLMベンチマーク入門（後編） ～P50・P95・P99から実運用の性能を読み解く～",
+    "url": "https://qiita.com/kooohei/items/2589c767463ec8570fdb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T08:51:05.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "be466b36fe2665f3",
+    "title": "ブラウザ完結で単一pathベクターSVGの静的QRコード生成器を実装する設計（Wi-Fi/vCard対応）",
+    "url": "https://zenn.dev/leon202404/articles/7d18d0a30c6415",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-28T08:39:11.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Up26pzfB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E5%25AE%258C%25E7%25B5%2590%25E3%2581%25A7%25E5%258D%2598%25E4%25B8%2580path%25E3%2583%2599%25E3%2582%25AF%25E3%2582%25BF%25E3%2583%25BCSVG%25E3%2581%25AE%25E9%259D%2599%25E7%259A%2584QR%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E7%2594%259F%25E6%2588%2590%25E5%2599%25A8%25E3%2582%2592%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%2599%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%2588Wi-Fi%252FvCard%25E5%25AF%25BE%25E5%25BF%259C%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Leon%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTG5Cd0lMYWRYUFQ0R2JlTkd4WllIejdFWnlsaVJ1eEdOSFA2T0x3VlItSUJxcWxRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "22d7969b48f5c3d7",
+    "title": "Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.",
+    "url": "https://qiita.com/J-T_ky2g/items/0c1fc214acc0d6a15d8d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T08:37:07.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "a66493aaff19d1e8",
+    "title": "デザインシステム・ガイドライン集 2026",
+    "url": "https://zenn.dev/15/articles/1899635124a266",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T08:20:14.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2F15%2Farticles%2F1899635124a266"
+  },
+  {
+    "id": "2f0983c69d307e12",
+    "title": "データ指向アプリケーションデザインを読んでみた！",
+    "url": "https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T08:13:27.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "c0fed18b74e05e9a",
+    "title": "AIに自動テストを書かせたら「全部緑」なのに半分アウトだった話と、手抜きを防ぐプロンプト",
+    "url": "https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-28T08:13:21.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "39f74f1f5d670389",
+    "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita",
+    "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T08:11:31.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2Fyangon%2Fitems%2F5dee7bc92749e8f714a1%3Futm_campaign%3Dpopular_items%26utm_medium%3Dtwitter%26utm_source%3Dbuffer"
+  },
+  {
+    "id": "0b2b6303cdc21328",
+    "title": "【資料公開】AI Builders Day 2026で「AIエージェントを作るつもりがMCP Serverを作っていた件」というタイトルで登壇しました！ | DevelopersIO",
+    "url": "https://dev.classmethod.jp/articles/ai-builders-day-2026-mcp-server/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T08:06:32.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fdev.classmethod.jp%2Farticles%2Fai-builders-day-2026-mcp-server%2F"
+  },
+  {
+    "id": "6ef1d9e5bf09e71c",
+    "title": "PDF.jsなしで日本語帳票の「セル座標ハイライト確認UI」を15行で作る (MIT UIキット + 抽出と検算API)",
+    "url": "https://zenn.dev/juntaklabs/articles/c8c22e37fa388b",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-28T07:59:44.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--MXP0VloD--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:PDF.js%25E3%2581%25AA%25E3%2581%2597%25E3%2581%25A7%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E5%25B8%25B3%25E7%25A5%25A8%25E3%2581%25AE%25E3%2580%258C%25E3%2582%25BB%25E3%2583%25AB%25E5%25BA%25A7%25E6%25A8%2599%25E3%2583%258F%25E3%2582%25A4%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%25E7%25A2%25BA%25E8%25AA%258DUI%25E3%2580%258D%25E3%2582%259215%25E8%25A1%258C%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%2520%2528MIT%2520UI%25E3%2582%25AD%25E3%2583%2583%25E3%2583%2588%2520%252B%2520%25E6%258A%25BD%25E5%2587%25BA%25E3%2581%25A8%25E6%25A4%259C%25E7%25AE%2597API%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Juntak%2520Labs%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JkMjQ3ZWZmNDYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "a80e0d9d5a2233b9",
+    "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
+    "url": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T07:53:29.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261228-tailremote-webrtc-remote-desktop%2F"
+  },
+  {
+    "id": "ba0ce50593f72d1f",
+    "title": "fast-check 5のfc.assertはawaitしないと、落ちるはずのテストがpassedになる",
+    "url": "https://zenn.dev/gzer0/articles/fast-check-v5-assert-needs-await",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-12-28T07:49:35.000Z",
+    "status": "pending",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--dXt31Lwk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:fast-check%25205%25E3%2581%25AEfc.assert%25E3%2581%25AFawait%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A8%25E3%2580%2581%25E8%2590%25BD%25E3%2581%25A1%25E3%2582%258B%25E3%2581%25AF%25E3%2581%259A%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%258Cpassed%25E3%2581%25AB%25E3%2581%25AA%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2598%25E3%2583%25BC%25E3%2581%259C%25E3%2582%258D%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M2N2RiNGNlOWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "ef68c58e79e42ee0",
+    "title": "Raspberry Pi 5でmacOS 27をネイティブに動かす「アップルパイ」化に成功。オープンソースの「Project Malum」「Pectin」が1コマンドで導入可能に | テクノエッジ TechnoEdge",
+    "url": "https://www.techno-edge.net/article/2026/12/28/6191.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T07:47:19.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.techno-edge.net%2Farticle%2F2026%2F12%2F28%2F6191.html"
+  },
+  {
     "id": "73fa4e75ea4be0a6",
     "title": "自作OpenID Providerのログイン方式を差し替え可能にして多要素認証に対応する",
     "url": "https://zenn.dev/maronn/articles/maronn-oidc-login-methods-and-mfa",
@@ -315,6 +550,15 @@
     "publishedAt": "2026-12-28T01:07:43.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Faiplus%2Farticle%2F2612%2F28%2F2000004409%2F"
+  },
+  {
+    "id": "8993f2ba66fe4540",
+    "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-28T01:06:30.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fatmarkit.itmedia.co.jp%2Fait%2Farticles%2F2612%2F28%2Fnews033.html"
   },
   {
     "id": "e374b74bcf875820",
@@ -4191,6 +4435,14 @@
     "url": "https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "source": "Qiita Popular",
     "publishedAt": "2026-12-23T22:05:20.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "3abeeac573128441",
+    "title": "Kubestronautへの道のり～5つの資格で広がったKubernetesの視野",
+    "url": "https://qiita.com/dsol_rin/items/58e7d21a5edee33bc8ee?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-23T22:04:44.000Z",
     "status": "pending"
   }
 ]
