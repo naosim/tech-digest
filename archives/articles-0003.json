@@ -1,14 +1,5 @@
 [
   {
-    "id": "700c772c4c41a7e7",
-    "title": "ひらがなをなぞるWeb練習帳を作る――線の順番と、採点しない設計",
-    "url": "https://zenn.dev/kanta13jp1/articles/hiragana-tracing-order-no-grading",
-    "source": "Zenn (playwright)",
-    "publishedAt": "2026-12-03T13:24:25.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--9M5_wtDN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25B2%25E3%2582%2589%25E3%2581%258C%25E3%2581%25AA%25E3%2582%2592%25E3%2581%25AA%25E3%2581%259E%25E3%2582%258BWeb%25E7%25B7%25B4%25E7%25BF%2592%25E5%25B8%25B3%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E2%2580%2595%25E2%2580%2595%25E7%25B7%259A%25E3%2581%25AE%25E9%25A0%2586%25E7%2595%25AA%25E3%2581%25A8%25E3%2580%2581%25E6%258E%25A1%25E7%2582%25B9%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kanta13jp1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2g4NWZvOWQzRUtTclFkb3pVYVBCcTBDNGtRc2JWWWRfRTNDTlVJbEE9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "e357382b31e50615",
     "title": "電子ペーパーの画面をHTML/CSSで作る ― reTerminal E1002とCloudflareによるダッシュボード開発",
     "url": "https://zenn.dev/enjoydarts/articles/e88fa5a1e3d12c",
@@ -10766,5 +10757,13 @@
     "category": "RELEASE",
     "summary": "# 開発者向け Web バリアント解説と技術概要\n\nWeb バリアントの採用戦略は、Next.js(App Router) をベースに TypeScript 型を基にしたスタックを採用しています。サーバーとクライアントを1つのコードベースで構築し、セキュリティとパフォーマンスを重視する設計です。\n\n## 結論\nこのアプローチは、安全性と柔軟性を両立させることで、課金システムや環境変数の管理を簡素化できます。ただし、`use client` の境界を適切に管理することが重要です。\n\n## 方法\n課題解決の手法として、静的解析とテストの層を明確に分離しています。\n- **静的解析**: `pnpm lint && pnpm typecheck` を使用し、型チェックを行います。\n- **テスト**: `pnpm test` でテストランナー（Vitest）を採用し、Playwright を使用する。\n- **セキュリティ対策**: Server Actions を直接呼び出し、 secrets をクライアント側から読み込むことを避けるため、`server-only` パッケージを使用します。\n\n本文には、具体的な機能追加や対象バージョンの情報は記載されていませんが、一般的なベストプラクティスとして推奨されています。\n\n## 本文に情報がない項目は推測せず「本文に記載なし」としてください\n要約の視点では、追加機能や変更された機能については、本文の構成から推測できません。ただし、基本的な技術構造と運用方法については正確に記述しています。",
     "imageUrls": []
+  },
+  {
+    "id": "9f69158468c70e56",
+    "title": "AIに任せた仕事が散らからなくなった。LinearとDotsで個人開発を進めてみた",
+    "url": "https://qiita.com/Tachiuo/items/dde9afe6a6d2a3aa8618?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-11-21T06:44:18.000Z",
+    "status": "pending"
   }
 ]
