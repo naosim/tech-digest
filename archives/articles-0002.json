@@ -1,31 +1,5 @@
 [
   {
-    "id": "e5c86ec9a729b063",
-    "title": "令和8年に「INFOBAR」が復活するも、通話とSMSしかできない「ダムフォン」に",
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/21/news011.html",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T06:49:45.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fmobile%2Farticles%2F2611%2F21%2Fnews011.html",
-    "category": "TROUBLESHOOT",
-    "summary": "ITmedia Mobile Weekly の最新調査結果によると、2026 年 11 月 12 日から 18 日まで収集されたアクセス数に基づき、上位 10 の記事を紹介しました。今回は「INFOBAR ZERO」が注目されました。従来の SIM ロックフリー端末とは異なる点で、au Design project がコンセプトを主導し、中国 CP Speed が開発・製造を行うという特徴があります。また、インターネット通信や VoLTE/SMS は搭載されていますが、機能は制限されており、デジタルデトックスの目的として SNS を避けるよう設計されています。\n\nしかし、現代の若者には電話番号ベースの交流に不慣れ傾向があり、単純なケータイでのコミュニケーションを好むという見込みがあります。この端末は「スマートフォンの便利さ」を楽しみながら、シンプルで人間とのつながりを重視するものであり、過剰なデジタルデトックスとは異なる可能性があります。今後の受け入れ範囲やユーザーへの影響については、本文には明確な説明がありません。\n\n課題は SNS 依存性のある若者のコミュニケーションスタイルと、簡素化された端末設計のバランスの問題です。解決方法は、ユーザーのニーズを考慮したカスタマイズや、SNS を活用しつつもシンプルに設計するよう検討されます。再発防止のポイントは、デジタル環境への適応を徹底し、過度な制限を避ける点にあります。",
-    "imageUrls": [
-      "https://image.itmedia.co.jp/mobile/articles/2611/21/si7101-Ranking-01.jpg"
-    ]
-  },
-  {
-    "id": "bb6a5a13fd58a84a",
-    "title": "AI駆動開発テンプレート Web 編 — Next.js + Biome + Vitest + Playwright の選び方",
-    "url": "https://zenn.dev/yochi/articles/ai-driven-dev-stack-web",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-11-21T06:47:11.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--In5CYIlp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2586%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%2588%2520Web%2520%25E7%25B7%25A8%2520%25E2%2580%2594%2520Next.js%2520%252B%2520Biome%2520%252B%2520Vitest%2520%252B%2520Playwrigh...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2582%2588%25E3%2582%2588%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U4YzBhZTUzZmUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "category": "RELEASE",
-    "summary": "# 開発者向け Web バリアント解説と技術概要\n\nWeb バリアントの採用戦略は、Next.js(App Router) をベースに TypeScript 型を基にしたスタックを採用しています。サーバーとクライアントを1つのコードベースで構築し、セキュリティとパフォーマンスを重視する設計です。\n\n## 結論\nこのアプローチは、安全性と柔軟性を両立させることで、課金システムや環境変数の管理を簡素化できます。ただし、`use client` の境界を適切に管理することが重要です。\n\n## 方法\n課題解決の手法として、静的解析とテストの層を明確に分離しています。\n- **静的解析**: `pnpm lint && pnpm typecheck` を使用し、型チェックを行います。\n- **テスト**: `pnpm test` でテストランナー（Vitest）を採用し、Playwright を使用する。\n- **セキュリティ対策**: Server Actions を直接呼び出し、 secrets をクライアント側から読み込むことを避けるため、`server-only` パッケージを使用します。\n\n本文には、具体的な機能追加や対象バージョンの情報は記載されていませんが、一般的なベストプラクティスとして推奨されています。\n\n## 本文に情報がない項目は推測せず「本文に記載なし」としてください\n要約の視点では、追加機能や変更された機能については、本文の構成から推測できません。ただし、基本的な技術構造と運用方法については正確に記述しています。",
-    "imageUrls": []
-  },
-  {
     "id": "9f69158468c70e56",
     "title": "AIに任せた仕事が散らからなくなった。LinearとDotsで個人開発を進めてみた",
     "url": "https://qiita.com/Tachiuo/items/dde9afe6a6d2a3aa8618?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -14180,5 +14154,23 @@
     "publishedAt": "2026-11-10T13:34:25.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fsue445.hatenablog.com%2Fentry%2F2026%2F11%2F10%2F223328"
+  },
+  {
+    "id": "b1b9cf870218a682",
+    "title": "Zod 4.4.0でついに`z.unknown()`がoptionalではなくなっていた",
+    "url": "https://zenn.dev/okayurisotto/articles/bc5f6a177cda8f",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-10T13:17:58.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--3wcrULAY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Zod%25204.4.0%25E3%2581%25A7%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25AB%2560z.unknown%2528%2529%2560%25E3%2581%258Coptional%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258A%25E3%2581%258B%25E3%2582%2586%25E3%2582%258A%25E3%2581%259E%25E3%2581%25A3%25E3%2581%25A8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk3Y2NlZDI1ODEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "fa9ca56c49621cc2",
+    "title": "Claude Code ハーネス�Deep Dive – 君はどこまで制御する？ -",
+    "url": "https://speakerdeck.com/takateeen_knj/20261110-claude-deepdive",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T12:56:40.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Ftakateeen_knj%2F20261110-claude-deepdive"
   }
 ]

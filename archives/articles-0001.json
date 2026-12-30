@@ -1,23 +1,5 @@
 [
   {
-    "id": "b1b9cf870218a682",
-    "title": "Zod 4.4.0でついに`z.unknown()`がoptionalではなくなっていた",
-    "url": "https://zenn.dev/okayurisotto/articles/bc5f6a177cda8f",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-11-10T13:17:58.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--3wcrULAY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Zod%25204.4.0%25E3%2581%25A7%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25AB%2560z.unknown%2528%2529%2560%25E3%2581%258Coptional%25E3%2581%25A7%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%258A%25E3%2581%258B%25E3%2582%2586%25E3%2582%258A%25E3%2581%259E%25E3%2581%25A3%25E3%2581%25A8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk3Y2NlZDI1ODEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
-    "id": "fa9ca56c49621cc2",
-    "title": "Claude Code ハーネス�Deep Dive – 君はどこまで制御する？ -",
-    "url": "https://speakerdeck.com/takateeen_knj/20261110-claude-deepdive",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-10T12:56:40.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Ftakateeen_knj%2F20261110-claude-deepdive"
-  },
-  {
     "id": "7f7774aa18131dbc",
     "title": "商工会議所ネット試験管理システムへの不正アクセスによる受験者情報（個人情報）漏えいの可能性について｜日本商工会議所",
     "url": "https://www.jcci.or.jp/news/news/2026/1110170000.html",
@@ -12783,6 +12765,15 @@
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Fmixi_engineers%2F2026_new_grad_training_security%3Fslide%3D27"
   },
   {
+    "id": "384b90702969b1f7",
+    "title": "Critを導入したらコーディングAIへのフィードバックがとても楽になった",
+    "url": "https://zenn.dev/tenkei/articles/5ba5c993dfb8d6",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-07-13T22:25:33.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Ftenkei%2Farticles%2F5ba5c993dfb8d6"
+  },
+  {
     "id": "bef55810ab408c88",
     "title": "【国のデータをしゃぶり尽くせ！】無料で使える公共データ100選【永久保存版】 - Qiita",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
@@ -12799,6 +12790,15 @@
     "publishedAt": "2026-06-30T14:50:37.000Z",
     "status": "pending",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Fknowledgework%2Farticles%2Fe2e-coverage"
+  },
+  {
+    "id": "cbc5f43d9d925f6f",
+    "title": "GitHub - tomasz-tomczyk/crit: Your feedback loop with the agent",
+    "url": "https://github.com/tomasz-tomczyk/crit",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-06-25T21:10:42.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.com%2Ftomasz-tomczyk%2Fcrit"
   },
   {
     "id": "0d8b90467d4f5949",

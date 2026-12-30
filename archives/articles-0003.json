@@ -1,23 +1,5 @@
 [
   {
-    "id": "b2ee53330cdf7d92",
-    "title": "Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」",
-    "url": "https://gigazine.net/news/20261203-atlasos/",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-03T14:20:27.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261203-atlasos%2F"
-  },
-  {
-    "id": "9171f3e9676503c6",
-    "title": "空気が重かったチームを、愚者のふりをして立て直した話 - Qiita",
-    "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-03T14:17:06.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2Fshouheitakai%2Fitems%2Ff7516da21b414cf67f8f"
-  },
-  {
     "id": "700c772c4c41a7e7",
     "title": "ひらがなをなぞるWeb練習帳を作る――線の順番と、採点しない設計",
     "url": "https://zenn.dev/kanta13jp1/articles/hiragana-tracing-order-no-grading",
@@ -10757,6 +10739,32 @@
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--YmndTMJH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E9%25BA%25BB%25E9%259B%2580%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2580%2581%25E5%25BA%258F%25E7%25AB%25A0%25E3%2581%25A74%25E5%2589%25B2%25E9%259B%25A2%25E8%2584%25B1%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2581%25AE%25E3%2582%2592%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2581%25A7%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E9%2583%25A8%25E5%25AE%25A4%25E7%25AA%2581%25E7%25A0%25B4%25E7%258E%2587%25E3%2581%258C60%2525%25E2%2586%259276%2525%25EF%25BC%2588%25E5%258D%2598%25E6%2597%25A5100%2525%25EF%25BC%2589%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%25B2%2588%25E4%25B8%2581%25E8%258A%25B1%25E3%2580%2590%25E5%2585%25AC%25E5%25BC%258F%25E3%2580%2591%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiMWQ3OTZlYjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
     "category": "RELEASE",
     "summary": "開発者向けに直訳調を避けた自然な日本語で要約します。\n\n**テーマ：技術記事の課題と解決方法**\nこの記事は、ブラウザ上で公開された無料ゲーム『裏麻雀譚』のアクセス解析データを分析し、3 つの重要な落とし穴を特定しました。最初には、ゲーム内のアクセス数とSNS の手応えを混同して計測していたため、正確なデータが得られなかった。次に、物語の序章から始まる「部室の東風戦」において、122 人の参加者中 40% が早期離脱したことが発見された。これは、ゲーム内のルールやシステム設定に誤りがあるため、エンジン側の調整が必要でした。また、CPU の処理速度が不安定になり、プレイヤーの操作を誤解させるバグも発見しました。最終的に、ゲームの仕組みを明確化し、プレイヤーの体験を改善するよう修正を行いました。\n\n**結論：推奨される解決策**\nこのゲームは、ブラウザで無料公開し、登録不要かつ広告なしで遊べます。ただし、アクセス解析データに基づき、部室の破局率や早期離脱率を正確に計測し、エンジン側のルール調整を行う必要があります。また、プレイヤーの操作ミスを防ぐため、CPU の処理速度を最適化し、適切なボタンや通知機能を追加するべきです。最終的に、ゲーム内の賭けや借金を架空に設定し、実際の現実的な価値を維持するよう注意が必要です。\n\n**方法：技術的アプローチと運用方法**\n課題解決には、Cloudflare Workers と D1 で匿名集計を行い、アクセス解析データを正確に取得しました。また、ゲームエンジン側で「部室は親が連荘しても 1 局で終わる」などのルール変更を実施し、システムを調整しました。CPU の処理速度の不安定さを改善するため、 mistakeRate の導入と、プレイヤー操作の精度向上を図りました。さらに、対人戦の段位戦や集計タイム案内機能を追加することで、遊べる場所を確保しました。すべての機能はブラウザで無料公開されており、登録不要かつ広告なしです。\n\n本文には補足情報は含まれていませんが、ゲーム内の賭けや借金は架空のものです。また、絵・音楽・効果音は生成 AI を使用しています。開発者はこれらの要素を調整し、プレイヤー体験を最適化しています。",
+    "imageUrls": []
+  },
+  {
+    "id": "e5c86ec9a729b063",
+    "title": "令和8年に「INFOBAR」が復活するも、通話とSMSしかできない「ダムフォン」に",
+    "url": "https://www.itmedia.co.jp/mobile/articles/2611/21/news011.html",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-21T06:49:45.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fmobile%2Farticles%2F2611%2F21%2Fnews011.html",
+    "category": "TROUBLESHOOT",
+    "summary": "ITmedia Mobile Weekly の最新調査結果によると、2026 年 11 月 12 日から 18 日まで収集されたアクセス数に基づき、上位 10 の記事を紹介しました。今回は「INFOBAR ZERO」が注目されました。従来の SIM ロックフリー端末とは異なる点で、au Design project がコンセプトを主導し、中国 CP Speed が開発・製造を行うという特徴があります。また、インターネット通信や VoLTE/SMS は搭載されていますが、機能は制限されており、デジタルデトックスの目的として SNS を避けるよう設計されています。\n\nしかし、現代の若者には電話番号ベースの交流に不慣れ傾向があり、単純なケータイでのコミュニケーションを好むという見込みがあります。この端末は「スマートフォンの便利さ」を楽しみながら、シンプルで人間とのつながりを重視するものであり、過剰なデジタルデトックスとは異なる可能性があります。今後の受け入れ範囲やユーザーへの影響については、本文には明確な説明がありません。\n\n課題は SNS 依存性のある若者のコミュニケーションスタイルと、簡素化された端末設計のバランスの問題です。解決方法は、ユーザーのニーズを考慮したカスタマイズや、SNS を活用しつつもシンプルに設計するよう検討されます。再発防止のポイントは、デジタル環境への適応を徹底し、過度な制限を避ける点にあります。",
+    "imageUrls": [
+      "https://image.itmedia.co.jp/mobile/articles/2611/21/si7101-Ranking-01.jpg"
+    ]
+  },
+  {
+    "id": "bb6a5a13fd58a84a",
+    "title": "AI駆動開発テンプレート Web 編 — Next.js + Biome + Vitest + Playwright の選び方",
+    "url": "https://zenn.dev/yochi/articles/ai-driven-dev-stack-web",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-21T06:47:11.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--In5CYIlp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2586%25E3%2583%25B3%25E3%2583%2597%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%2588%2520Web%2520%25E7%25B7%25A8%2520%25E2%2580%2594%2520Next.js%2520%252B%2520Biome%2520%252B%2520Vitest%2520%252B%2520Playwrigh...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2588%25E3%2582%2588%25E3%2582%2588%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U4YzBhZTUzZmUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "category": "RELEASE",
+    "summary": "# 開発者向け Web バリアント解説と技術概要\n\nWeb バリアントの採用戦略は、Next.js(App Router) をベースに TypeScript 型を基にしたスタックを採用しています。サーバーとクライアントを1つのコードベースで構築し、セキュリティとパフォーマンスを重視する設計です。\n\n## 結論\nこのアプローチは、安全性と柔軟性を両立させることで、課金システムや環境変数の管理を簡素化できます。ただし、`use client` の境界を適切に管理することが重要です。\n\n## 方法\n課題解決の手法として、静的解析とテストの層を明確に分離しています。\n- **静的解析**: `pnpm lint && pnpm typecheck` を使用し、型チェックを行います。\n- **テスト**: `pnpm test` でテストランナー（Vitest）を採用し、Playwright を使用する。\n- **セキュリティ対策**: Server Actions を直接呼び出し、 secrets をクライアント側から読み込むことを避けるため、`server-only` パッケージを使用します。\n\n本文には、具体的な機能追加や対象バージョンの情報は記載されていませんが、一般的なベストプラクティスとして推奨されています。\n\n## 本文に情報がない項目は推測せず「本文に記載なし」としてください\n要約の視点では、追加機能や変更された機能については、本文の構成から推測できません。ただし、基本的な技術構造と運用方法については正確に記述しています。",
     "imageUrls": []
   }
 ]
