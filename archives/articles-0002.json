@@ -1,19 +1,5 @@
 [
   {
-    "id": "338e93f9f4a33b80",
-    "title": "スシロー、アメリカ・ニューヨーク1号店が大行列の人気「チップ不要なシステムも好評の理由」→アメリカ人も面倒くさいと思ってるのかよ…",
-    "url": "https://togetter.com/li/2773198",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-11-21T06:18:40.000Z",
-    "status": "completed",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftogetter.com%2Fli%2F2773198",
-    "category": "TUTORIAL",
-    "summary": "# 開発者向け：直訳調を避けた自然な要約\n\n**テーマ：課題と技術**\nこの記事は、アメリカのニューヨークで開店した「スシロー」店舗について、顧客の反応とシステム設計について解説しています。従来の店舗ではスタッフが全ての業務を行っていたため、チップが必要でしたが、現在はセルフサービス化や自動化により、機械による受け取りが行われるようになりました。これにより、顧客にとってチップの要求は意味不明な状況となり、多くの人が「チップ不要」と称賛しています。\n\n**結論：推奨事項と結果**\n店舗の自動化化は、顧客体験を向上させつつも、チップの必要性を否定する傾向にあります。特にコンビニや飲食店などのセルフサービスでは、機械による受け取りにより顧客の不便感や誤解を防ぐことが重要です。この仕組みは、顧客の満足度を高めるだけでなく、企業側としてもコスト削減や効率化に寄与する可能性があります。\n\n**方法：解決手順と仕組み**\n課題を解決するには、店舗の自動化システムへの移行が必要です。従来の人工的な対応とは異なり、機械が受け取りを行い、顧客にサービスを提供します。これにより、顧客の行動記録や選択プロセスが明確になり、誤解や不満の発生を防ぐことができます。また、システムの設定や運用は専門知識が必要ですが、基本的な仕組みは誰でも理解できる設計です。\n\n本文には具体的な技術用語や詳細な手順が含まれていませんが、一般的な自動化システムの概要として説明しています。導入された情報は、顧客の行動変化と店舗の設計変更に基づいています。",
-    "imageUrls": [
-      "https://s.tgstc.com/static/web/p.gif"
-    ]
-  },
-  {
     "id": "7b9a9c8e46cc03e6",
     "title": "個人開発のAI診断アプリを「検索流入ゼロ構造」から脱却させるハイブリッド設計（Next.js 16 / JSON-LD / llms.txt",
     "url": "https://zenn.dev/rs09/articles/8fb41cefa1e5f9",
@@ -14174,5 +14160,14 @@
     "publishedAt": "2026-11-10T12:44:33.000Z",
     "status": "completed",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--Ncpe-LCj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Next.js%2520%25E3%2581%25A7%2520fs%2520%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581Vercel%2520%25E4%25B8%258A%25E3%2581%25A0%25E3%2581%2591%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2581%258C%25E7%25A9%25BA%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2520%25E2%2580%2595%2520Output%2520File%2520Trac...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2581%25E3%2581%2590%25E3%2582%258D%25E3%2581%2586%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWRTQjJ3UFQxWng0bDExWnQ5S1NpeExyaVlaTlY4S21lRl93SXNob1hhRElxQmVYTT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "14e4283194656e6f",
+    "title": "AIと始める監視基盤なしの セキュリティ監視 / secmon-without-a-siem",
+    "url": "https://speakerdeck.com/mizutani/ai-to-hajimeru-kanshi-kiban-nashi-no-sekyuriti-kanshi-2",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T12:43:37.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Fmizutani%2Fai-to-hajimeru-kanshi-kiban-nashi-no-sekyuriti-kanshi-2"
   }
 ]

@@ -1,32 +1,5 @@
 [
   {
-    "id": "1effb74167d749d0",
-    "title": "SVGの図形パズルで、6択から正解が読めた話と横画面の1px差",
-    "url": "https://zenn.dev/shu_webtools/articles/59f793cdb71685",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-23T15:12:21.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--JzVYX49H--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SVG%25E3%2581%25AE%25E5%259B%25B3%25E5%25BD%25A2%25E3%2583%2591%25E3%2582%25BA%25E3%2583%25AB%25E3%2581%25A7%25E3%2580%25816%25E6%258A%259E%25E3%2581%258B%25E3%2582%2589%25E6%25AD%25A3%25E8%25A7%25A3%25E3%2581%258C%25E8%25AA%25AD%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%25E3%2581%25A8%25E6%25A8%25AA%25E7%2594%25BB%25E9%259D%25A2%25E3%2581%25AE1px%25E5%25B7%25AE%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2597%25E3%2582%2585%25E3%2581%2586%25EF%25BD%259C%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M2NTEyODJjNDQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
-    "id": "9cd9317693c1ee48",
-    "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG",
-    "url": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-23T14:40:29.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech-blog.optim.co.jp%2Fentry%2F2026%2F12%2F23%2F100000"
-  },
-  {
-    "id": "b6d887480c69ac54",
-    "title": "TypeScript 6と7.1のSnapshotは何が違うのか",
-    "url": "https://zenn.dev/akinko0915/articles/8b38749c54ae8e",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-23T14:32:54.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--QDJrxtqz--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TypeScript%25206%25E3%2581%25A87.1%25E3%2581%25AESnapshot%25E3%2581%25AF%25E4%25BD%2595%25E3%2581%258C%25E9%2581%2595%25E3%2581%2586%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:akinko%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSy13cHdwSE5jYThHWWJKMHBCb0NRU3A3WFlZd3Q0Wjc5SFY3clVhWENIUmFpSTlXZz1zOTYtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "e0c713fb35bbc65f",
     "title": "ブラウザ完結・依存ゼロの TypeScript で画像・Office・音声のメタデータを無劣化クリーニングする設計メモ",
     "url": "https://zenn.dev/penn7/articles/6e65a9a8df4ba9",
@@ -1900,6 +1873,15 @@
     "publishedAt": "2026-12-21T23:00:06.000Z",
     "status": "pending",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--qAEW8P2q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%25E3%2581%25AEsearch_result%25E3%2581%25A7%25E5%2587%25BA%25E5%2585%25B8%25E4%25BB%2598%25E3%2581%258D%25E3%2581%25AE%25E5%259B%259E%25E7%25AD%2594%25E3%2582%2592%25E8%25BF%2594%25E3%2581%2599%25E6%259C%2580%25E5%25B0%258F%25E3%2581%25AERAG%25EF%25BC%2588TypeScript%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%25B4%25B0%25E5%2580%2589%2520%25E5%25B0%259A%25E5%25B0%2586%25EF%25BD%259CRiize%2520Advisors%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSk1FZ1NRb1VFUk5oQ1hGT0w0ZFdNNzZkRzhPZndoLVZsdmVUdUV2ZzJpX09Bbk1VND1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "e0c2247aa389a5a0",
+    "title": "AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ",
+    "url": "https://devblog.lac.co.jp/entry/20261218",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-21T22:47:38.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fdevblog.lac.co.jp%2Fentry%2F20261218"
   },
   {
     "id": "d841a46bc558f57e",
@@ -6498,6 +6480,15 @@
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256520%2F"
   },
   {
+    "id": "2ff82f10abba9c03",
+    "title": "GitHub - duckdb/dux: Prototype builds of the DUX desktop app and their update feeds",
+    "url": "https://github.com/duckdb/dux",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-17T06:54:52.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgithub.com%2Fduckdb%2Fdux"
+  },
+  {
     "id": "1dcf1c3e3fb37ea8",
     "title": "自作RDBで学ぶストレージ管理",
     "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
@@ -8746,6 +8737,14 @@
     "url": "https://qiita.com/TakaGame11/items/47c742e331427fe1e553?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "source": "Qiita Popular",
     "publishedAt": "2026-12-14T22:07:33.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "40e4630102340750",
+    "title": "AIエージェントの危ないツール呼び出しを、Gemini Decisions APIで止めてみた",
+    "url": "https://qiita.com/YuzukiShinohara/items/2e1a2c30492f00371622?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-14T22:07:22.000Z",
     "status": "pending"
   }
 ]
