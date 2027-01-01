@@ -1,23 +1,5 @@
 [
   {
-    "id": "e0c713fb35bbc65f",
-    "title": "ブラウザ完結・依存ゼロの TypeScript で画像・Office・音声のメタデータを無劣化クリーニングする設計メモ",
-    "url": "https://zenn.dev/penn7/articles/6e65a9a8df4ba9",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-23T14:16:18.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--zs0M7dKf--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E5%25AE%258C%25E7%25B5%2590%25E3%2583%25BB%25E4%25BE%259D%25E5%25AD%2598%25E3%2582%25BC%25E3%2583%25AD%25E3%2581%25AE%2520TypeScript%2520%25E3%2581%25A7%25E7%2594%25BB%25E5%2583%258F%25E3%2583%25BBOffice%25E3%2583%25BB%25E9%259F%25B3%25E5%25A3%25B0%25E3%2581%25AE%25E3%2583%25A1%25E3%2582%25BF%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%2592%25E7%2584%25A1%25E5%258A%25A3%25E5%258C%2596%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%258B%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%2599%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:penn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTG12VlVQb1lUMXE2SldRaGgwYjVjbVZUYXhBWWVXZHZIYm5UNzlSOXgyQWRCbW5Wbz1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
-    "id": "f75ac99a9e69f7ec",
-    "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog",
-    "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
-    "source": "はてなブックマーク IT 人気記事",
-    "publishedAt": "2026-12-23T14:14:57.000Z",
-    "status": "pending",
-    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fengineers.ntt-west.co.jp%2Fentry%2F2026%2F12%2F23%2F093000"
-  },
-  {
     "id": "a928c5f442f12247",
     "title": "Bun 1.5 の bun check・lint・fmt を tsc・ESLint・Prettier と手元の Mac で比べた",
     "url": "https://zenn.dev/lecto/articles/64734b2f011cc1",
@@ -7316,6 +7298,15 @@
     "status": "pending"
   },
   {
+    "id": "79e22f10a59efe45",
+    "title": "Go1.28以降は構造体を渡すのが短く書けそう",
+    "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-12-16T09:56:16.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Faqyuki%2Farticles%2Fgo-type-inferred-composite-literal"
+  },
+  {
     "id": "15a40e3515bb6810",
     "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
     "url": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
@@ -8745,6 +8736,14 @@
     "url": "https://qiita.com/YuzukiShinohara/items/2e1a2c30492f00371622?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "source": "Qiita Popular",
     "publishedAt": "2026-12-14T22:07:22.000Z",
+    "status": "pending"
+  },
+  {
+    "id": "ca14dbd7db23935c",
+    "title": "量子クラウドって実際どうなの？第6の発見：待ち時間の短縮に工夫が必要",
+    "url": "https://qiita.com/imh1104/items/0286091bf4b0e2f22028?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "source": "Qiita Popular",
+    "publishedAt": "2026-12-14T22:06:38.000Z",
     "status": "pending"
   }
 ]
