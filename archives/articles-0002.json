@@ -1,20 +1,5 @@
 [
   {
-    "id": "7b9a9c8e46cc03e6",
-    "title": "個人開発のAI診断アプリを「検索流入ゼロ構造」から脱却させるハイブリッド設計（Next.js 16 / JSON-LD / llms.txt",
-    "url": "https://zenn.dev/rs09/articles/8fb41cefa1e5f9",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-11-21T06:02:15.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--pg5m2TF0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AEAI%25E8%25A8%25BA%25E6%2596%25AD%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E3%2580%258C%25E6%25A4%259C%25E7%25B4%25A2%25E6%25B5%2581%25E5%2585%25A5%25E3%2582%25BC%25E3%2583%25AD%25E6%25A7%258B%25E9%2580%25A0%25E3%2580%258D%25E3%2581%258B%25E3%2582%2589%25E8%2584%25B1%25E5%258D%25B4%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2583%258F%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2589%25E8%25A8%25AD%25E8%25A8%2588%25EF%25BC%2588Next.js%252016%2520%252F%2520JSON-...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:RS09%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM4MTVjMzI0MjQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "category": "RELEASE",
-    "summary": "# 開発者向け：動的AI診断と構造化データのハイブリッドアーキテクチャ\n\n## 課題と技術の概要\n開発者は個人開発アプリの構築において、動的なAIツールと静的SSGコンテンツの統合を課題として直面しました。初期リリース時は構造的な壁があり、検索エンジンとユーザーの回遊を継続的に生成するWebサービスへ移行する設計を再設計しました。これにより、動的ルートと静的記事の両方を連携させることで、検索流入とユーザーの回遊を形成するハイブリッド構成を実現しました。\n\n## 結論\n本プロジェクトは、動的AI診断と構造化データの統合を基に、Google検索やChatGPTなどの外部ツールとの連携を強化し、ユーザーの体験を向上させる設計です。結果として、単発のツールから継続的なサービスへと進化させ、より価値あるコンテンツを提供できるようになっています。\n\n## 方法\n課題解決のための技術設計は以下の4つの構成要素に基づいています。\n\n1. **動的AI診断×静的SSG**：サイト全体の構造を1ページの診断アプリから拡張し、全21ページのコンテンツを静的HTMLとして生成します。これにより、検索エンジンとユーザーの回遊を継続的に生成します。\n2. **4層JSON-LDとllms.txt**：旅行先やサービスの調べ物を機械可読な形で正確に伝えるために、Google検索だけでなくChatGPTやAIオーバービューなどのツールとの連携を支援する仕組みを実装しました。\n3. **動的ルートとパラメータ生成**：Next.js 16 App Routerのparamsを非同期処理し、ページごとのメタデータを生成します。\n4. **LLMエージェントの配置**：サイト全体の概要とURLマップを1回のフェッチで把握し、AIエージェントにアクセス可能な情報を提供します。\n\n本文には具体的なコードの詳細が含まれていますが、技術的な仕組みは上記の項目で説明されています。",
-    "imageUrls": [
-      "https://static.zenn.studio/user-upload/08f436b4ed8f-20261121.png",
-      "https://static.zenn.studio/user-upload/279d7006f163-20261121.png"
-    ]
-  },
-  {
     "id": "3186752f79592caa",
     "title": "Coding Agent が書いたコードコメントを全部削除した話",
     "url": "https://zenn.dev/ryodev/articles/52ec76c5d3d467",
@@ -14169,5 +14154,14 @@
     "publishedAt": "2026-11-10T12:43:37.000Z",
     "status": "completed",
     "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Fmizutani%2Fai-to-hajimeru-kanshi-kiban-nashi-no-sekyuriti-kanshi-2"
+  },
+  {
+    "id": "f0348594d138227e",
+    "title": "職務経歴書の JSON から「技術ごとの経験年数」を出す ― 形を決めつけない集計を TypeScript で",
+    "url": "https://zenn.dev/megrou/articles/e04a9edaaea79d",
+    "source": "Zenn (TypeScript)",
+    "publishedAt": "2026-11-10T12:41:25.000Z",
+    "status": "completed",
+    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--XSbG8RuA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2581%25B7%25E5%258B%2599%25E7%25B5%258C%25E6%25AD%25B4%25E6%259B%25B8%25E3%2581%25AE%2520JSON%2520%25E3%2581%258B%25E3%2582%2589%25E3%2580%258C%25E6%258A%2580%25E8%25A1%2593%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AE%25E7%25B5%258C%25E9%25A8%2593%25E5%25B9%25B4%25E6%2595%25B0%25E3%2580%258D%25E3%2582%2592%25E5%2587%25BA%25E3%2581%2599%2520%25E2%2580%2595%2520%25E5%25BD%25A2%25E3%2582%2592%25E6%25B1%25BA%25E3%2582%2581%25E3%2581%25A4%25E3%2581%2591%25E3%2581%25AA%25E3%2581%2584%25E9%259B%2586%25E8%25A8%2588%25E3%2582%2592%2520TypeScript%2520%25E3%2581%25A7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2581%25E3%2581%2590%25E3%2582%258D%25E3%2581%2586%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWRTQjJ3UFQxWng0bDExWnQ5S1NpeExyaVlaTlY4S21lRl93SXNob1hhRElxQmVYTT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   }
 ]
