@@ -1,14 +1,5 @@
 [
   {
-    "id": "5ffeb5652cb04045",
-    "title": "AIと作るサッカー経営ゲーム、最初の仮組みは不合格でした",
-    "url": "https://zenn.dev/45395/articles/782ac095643b4a",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-12-03T10:52:58.000Z",
-    "status": "pending",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--KBAfdv-Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A8%25E4%25BD%259C%25E3%2582%258B%25E3%2582%25B5%25E3%2583%2583%25E3%2582%25AB%25E3%2583%25BC%25E7%25B5%258C%25E5%2596%25B6%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%25E3%2580%2581%25E6%259C%2580%25E5%2588%259D%25E3%2581%25AE%25E4%25BB%25AE%25E7%25B5%2584%25E3%2581%25BF%25E3%2581%25AF%25E4%25B8%258D%25E5%2590%2588%25E6%25A0%25BC%25E3%2581%25A7%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:45395%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ4NDc1YjQzMzAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  {
     "id": "793eebea87f8693d",
     "title": "漫画翻訳拡張のフロント設計：Canvas抽出・DPR・縦書きRTLソート",
     "url": "https://zenn.dev/mangatranslate/articles/1fed0490083fe3",
@@ -5706,6 +5697,15 @@
     "category": "RELEASE",
     "summary": "# 開発者向け：GitHub 攻撃対応とセキュリティ強化\n\n**テーマ**: 企業の GitHub アカウントへのアクセス権限が不正に利用された問題について。\n**結論**: 攻撃者は顧客データの取得を試みましたが、1Password のサービスは影響を受けず、セキュリティ強化を推奨します。\n**方法**: GitHub アカウントを削除し、盗んだトークンをリvoke しました。また、認証メールのコード長さを拡張し、 brute force を防ぎます。\n\n本文では、1Password は顧客データのアクセスを制限しており、セキュリティ対策としてコードの長さを増やし、認証プロセスを強化しています。攻撃者は内部データや CI/CD システムへのアクセスを試みましたが、これらは顧客データではありません。また、セキュリティチームは独立した専門家により検証を行いました。ユーザーには phishing 詐欺への注意を促し、正しい手順でパスワードを入力することを推奨します。",
     "imageUrls": []
+  },
+  {
+    "id": "4b583ac093cb5477",
+    "title": "AIと速く作れる時代に、要求と設計をどう確かめるか ーイベントストーミングとSDDの実践ー",
+    "url": "https://speakerdeck.com/syobochim/20261125-modeling-forum-eventstorming-and-kiro",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-25T18:40:17.000Z",
+    "status": "pending",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Fsyobochim%2F20261125-modeling-forum-eventstorming-and-kiro"
   },
   {
     "id": "afaec72e73bbedad",
