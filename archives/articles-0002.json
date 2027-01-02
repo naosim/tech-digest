@@ -1,17 +1,5 @@
 [
   {
-    "id": "3186752f79592caa",
-    "title": "Coding Agent が書いたコードコメントを全部削除した話",
-    "url": "https://zenn.dev/ryodev/articles/52ec76c5d3d467",
-    "source": "Zenn (TypeScript)",
-    "publishedAt": "2026-11-21T05:20:05.000Z",
-    "status": "completed",
-    "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--e9OJ1Di7--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Coding%2520Agent%2520%25E3%2581%258C%25E6%259B%25B8%25E3%2581%2584%25E3%2581%259F%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2582%25B3%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E5%2585%25A8%25E9%2583%25A8%25E5%2589%258A%25E9%2599%25A4%25E3%2581%2597%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ryo%2520%257C%2520AI%2520Agent%2520%252F%2520NLP%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgxMjE0MzgyY2UuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "category": "GENERAL",
-    "summary": "# 開発者向け：Coding Agent のコメント管理の改善方法\n\n## 課題と技術の概要\n開発者は、Coding Agent の生産性を高めるために、既存のコードベースに問題のある実装パターンや古い説明コメントを削除する方針を採用しました。このアプローチは、AI Native な開発スタイルを維持しつつ、Agent が誤った情報を生成しないよう設計されています。\n\n## 結論\nコードコメントを削除することで、SaaS プロジェクトの信頼性を向上させ、AI Agent の記憶として機能するコードベースの品質を確保することが推奨されます。\n\n## 方法\n1. **コードコメントの分類と調査**: 対象プロジェクトのコード（TypeScript, React など）を調査し、コメントの性質を分類しました。\n2. **削除戦略の適用**:\n   - 読めば分かる内容や古い説明は削除\n   - 未解決の問題は TODO に移行\n   - 重要な設計判断は ADR に記載\n3. **PStack の活用**: PStack の /no-comments Skill を使用し、コメント削除と実装の改善を併計しました。\n4. **Lint ルールの導入**: pnpm check と GitHub Actions にコメント削除ルールを組み込み、再度コメント追加を防ぐ仕組みを構築しました。\n\n## 本文の補足\n本文では、開発者がコメントを削除する理由や、具体的な技術的な手順について詳細な説明が記載されています。特に、AI Native な開発スタイルへの移行と、コードベースの信頼性を高めるためのシステム設計が重要なポイントです。",
-    "imageUrls": []
-  },
-  {
     "id": "e769aef38ddf01a8",
     "title": "SES2026 で、AI 生成コードを採用する場面に診断を置く方式を発表しました（VibeGuard）",
     "url": "https://zenn.dev/kd_yuta/articles/ses2026-vibeguard-adoption-points",
@@ -14163,5 +14151,14 @@
     "publishedAt": "2026-11-10T12:41:25.000Z",
     "status": "completed",
     "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--XSbG8RuA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2581%25B7%25E5%258B%2599%25E7%25B5%258C%25E6%25AD%25B4%25E6%259B%25B8%25E3%2581%25AE%2520JSON%2520%25E3%2581%258B%25E3%2582%2589%25E3%2580%258C%25E6%258A%2580%25E8%25A1%2593%25E3%2581%2594%25E3%2581%25A8%25E3%2581%25AE%25E7%25B5%258C%25E9%25A8%2593%25E5%25B9%25B4%25E6%2595%25B0%25E3%2580%258D%25E3%2582%2592%25E5%2587%25BA%25E3%2581%2599%2520%25E2%2580%2595%2520%25E5%25BD%25A2%25E3%2582%2592%25E6%25B1%25BA%25E3%2582%2581%25E3%2581%25A4%25E3%2581%2591%25E3%2581%25AA%25E3%2581%2584%25E9%259B%2586%25E8%25A8%2588%25E3%2582%2592%2520TypeScript%2520%25E3%2581%25A7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2581%25E3%2581%2590%25E3%2582%258D%25E3%2581%2586%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWRTQjJ3UFQxWng0bDExWnQ5S1NpeExyaVlaTlY4S21lRl93SXNob1hhRElxQmVYTT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  {
+    "id": "8fac6fdb2acf855f",
+    "title": "【独自】Suica「ウォークスルー改札」対応の裏側　iPhoneとAndroidが「UWB乗車」に27年後半対応へ（鈴木淳也）",
+    "url": "https://japan.cnet.com/article/35254664/",
+    "source": "はてなブックマーク IT 人気記事",
+    "publishedAt": "2026-11-10T11:45:08.000Z",
+    "status": "completed",
+    "imageUrl": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35254664%2F"
   }
 ]
